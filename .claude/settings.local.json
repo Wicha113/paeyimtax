@@ -56,7 +56,8 @@
       "Bash(for f:*)",
       "Bash(do)",
       "Bash(sed -i '' 's/border-radius: 50%; object-fit: cover;/border-radius: 50%; object-fit: cover; object-position: center 18%;/g' \"$f\")",
-      "Bash(done)"
+      "Bash(done)",
+      "WebFetch(domain:gemini.google.com)"
     ]
   },
   "hooks": {
