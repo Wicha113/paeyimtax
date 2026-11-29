@@ -1,0 +1,2053 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="ใส่ 3 ตัวเลข รายได้ ต้นทุน จำนวนคน แล้วดูว่าอยู่บุคคลธรรมดากับจดนิติบุคคล จ่ายรวมทั้งปีต่างกันกี่บาท รวมค่าทำบัญชีและสอบบัญชีแล้ว ปีภาษี 2569">
+<link rel="canonical" href="https://taxpaeyim.com/try.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="แป๊ะยิ้มเล่าเรื่อง" />
+<meta property="og:title" content="จดบริษัทคุ้มไหม — ลองคำนวณฟรี | แป๊ะยิ้มเล่าเรื่อง" />
+<meta property="og:description" content="ใส่ 3 ตัวเลข รายได้ ต้นทุน จำนวนคน แล้วดูว่าอยู่บุคคลธรรมดากับจดนิติบุคคล จ่ายรวมทั้งปีต่างกันกี่บาท รวมค่าทำบัญชีและสอบบัญชีแล้ว ปีภาษี 2569" />
+<meta property="og:url" content="https://taxpaeyim.com/try.html" />
+<meta property="og:image" content="https://taxpaeyim.com/images/sme01.JPG" />
+<meta property="og:locale" content="th_TH" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>จดบริษัทคุ้มไหม — ลองคำนวณฟรี | แป๊ะยิ้มเล่าเรื่อง</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  :root{
+    --ink:#0E2033;
+    --ink-2:#2C4257;
+    --muted:#63788C;
+    --hair:#D3DCE4;
+    --hair-soft:#E4EAEF;
+    --paper:#EDF1F4;
+    --surface:#FFFFFF;
+    --surface-2:#F6F9FB;
+    --accent:#0B5FA5;
+    --accent-soft:#E2EDF7;
+    --good:#1B6E4B;
+    --good-soft:#E0F0E8;
+    --warn:#96650A;
+    --warn-soft:#FBF0DA;
+    --bad:#9D3427;
+    --bad-soft:#FBE8E4;
+    --field:#FFFAE8;
+    --field-line:#E3D6A6;
+    --shadow:0 1px 2px rgba(14,32,51,.06), 0 8px 24px rgba(14,32,51,.06);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --ink:#E7EEF5; --ink-2:#BCCBD9; --muted:#8CA1B4;
+      --hair:#2B3D4F; --hair-soft:#22323F;
+      --paper:#0D1720; --surface:#141F2A; --surface-2:#19262F;
+      --accent:#6FB2E8; --accent-soft:#17303F;
+      --good:#6ED3A2; --good-soft:#12302A;
+      --warn:#E1B155; --warn-soft:#332A16;
+      --bad:#EE8F7F; --bad-soft:#3A201C;
+      --field:#22291C; --field-line:#4A5230;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#E7EEF5; --ink-2:#BCCBD9; --muted:#8CA1B4;
+    --hair:#2B3D4F; --hair-soft:#22323F;
+    --paper:#0D1720; --surface:#141F2A; --surface-2:#19262F;
+    --accent:#6FB2E8; --accent-soft:#17303F;
+    --good:#6ED3A2; --good-soft:#12302A;
+    --warn:#E1B155; --warn-soft:#332A16;
+    --bad:#EE8F7F; --bad-soft:#3A201C;
+    --field:#22291C; --field-line:#4A5230;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    color-scheme: dark;
+  }
+
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"IBM Plex Sans Thai","Sarabun",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:15px; line-height:1.6; -webkit-text-size-adjust:100%;
+  }
+  *{box-sizing:border-box}
+  h1,h2,h3{margin:0;font-family:"Noto Serif Thai","IBM Plex Sans Thai",serif;font-weight:700;text-wrap:balance;line-height:1.3}
+  p{margin:0}
+  .num{font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono","IBM Plex Sans Thai",monospace}
+
+  /* ---------- gate ---------- */
+  .gate{min-height:88vh;display:flex;align-items:center;justify-content:center;padding:32px 16px}
+  .gate-card{width:100%;max-width:520px;background:var(--surface);border:1px solid var(--hair);border-radius:4px;box-shadow:var(--shadow);overflow:hidden}
+  .gate-top{background:#0E2033;color:#F2F6FA;padding:26px 28px 22px}
+  :root[data-theme="dark"] .gate-top{background:#08131C}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gate-top{background:#08131C}}
+  .brandline{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FB4D4;margin-bottom:12px;font-weight:600}
+  .gate-top h1{color:#FFFFFF;font-size:27px}
+  .gate-top .sub{color:#B7CBDC;font-size:14px;margin-top:8px}
+  .gate-body{padding:24px 28px 28px;display:flex;flex-direction:column;gap:18px}
+  .gate-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+  .gate-list li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-2)}
+  .gate-list li::before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:9px}
+  .pw-row{display:flex;gap:8px;flex-wrap:wrap}
+  .pw-row input{flex:1 1 180px;min-width:0;padding:11px 13px;font-size:16px;font-family:inherit;background:var(--field);border:1px solid var(--field-line);border-radius:3px;color:var(--ink)}
+  button{font-family:inherit;cursor:pointer}
+  .btn{padding:11px 20px;font-size:15px;font-weight:600;background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:3px}
+  :root[data-theme="dark"] .btn{color:#08131C}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#08131C}}
+  .btn:hover{filter:brightness(1.08)}
+  .gate-err{color:var(--bad);font-size:13.5px;font-weight:600;margin-top:8px}
+  .pw-aux{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-top:8px;font-size:12.5px;color:var(--muted)}
+  .linkbtn{background:none;border:0;padding:0;font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  .gate-note{font-size:12.5px;color:var(--muted);border-top:1px solid var(--hair-soft);padding-top:14px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* ---------- app shell ---------- */
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px 56px}
+  .masthead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:22px 0 16px;border-bottom:2px solid var(--ink);margin-bottom:22px}
+  .masthead h1{font-size:23px}
+  .masthead .meta{font-size:12px;color:var(--muted);letter-spacing:.04em;text-align:right}
+  .cols{display:grid;grid-template-columns:372px minmax(0,1fr);gap:22px;align-items:start}
+  .cols > *{min-width:0}
+  @media (max-width:940px){.cols{grid-template-columns:minmax(0,1fr)}}
+
+  .panel{background:var(--surface);border:1px solid var(--hair);border-radius:4px;box-shadow:var(--shadow)}
+  .panel + .panel{margin-top:18px}
+  .panel-hd{padding:13px 16px;border-bottom:1px solid var(--hair-soft);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .panel-hd h2{font-size:16px}
+  .panel-hd .tag{font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+  .panel-bd{padding:16px}
+
+  form.inputs{max-height:calc(100vh - 40px);overflow-y:auto;position:sticky;top:calc(env(safe-area-inset-top, 0px) + 12px)}
+  @media (max-width:940px){form.inputs{position:static;max-height:none;overflow:visible}}
+  .group{margin:0;padding:0;border:0}
+  .group + .group{margin-top:18px;padding-top:16px;border-top:1px solid var(--hair-soft)}
+  .group legend{padding:0;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:11px}
+  .fld{display:flex;flex-direction:column;gap:4px}
+  .fld + .fld{margin-top:12px}
+  .fld label{font-size:13.5px;font-weight:500;color:var(--ink-2)}
+  .fld .hint{font-size:11.5px;color:var(--muted);line-height:1.45}
+  .inp{display:flex;align-items:stretch;border:1px solid var(--field-line);border-radius:3px;background:var(--field);overflow:hidden}
+  .inp input{flex:1 1 auto;min-width:0;border:0;background:transparent;color:var(--ink);font-family:"IBM Plex Mono","IBM Plex Sans Thai",monospace;font-variant-numeric:tabular-nums;font-size:15px;padding:8px 10px;text-align:right}
+  .inp input:focus{outline:none}
+  .inp:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+  .inp .unit{flex:0 0 auto;display:flex;align-items:center;padding:0 9px;font-size:12px;color:var(--muted);background:var(--surface-2);border-left:1px solid var(--field-line)}
+  .inp.off{opacity:.45;pointer-events:none}
+  .seg{display:flex;border:1px solid var(--hair);border-radius:3px;overflow:hidden}
+  .seg button{flex:1;padding:8px 6px;font-size:13px;font-weight:600;border:0;background:var(--surface-2);color:var(--muted)}
+  .seg button + button{border-left:1px solid var(--hair)}
+  .seg button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  :root[data-theme="dark"] .seg button[aria-pressed="true"]{color:#08131C}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .seg button[aria-pressed="true"]{color:#08131C}}
+
+  details.adv{margin-top:18px;padding-top:16px;border-top:1px solid var(--hair-soft)}
+  details.adv > summary{cursor:pointer;list-style:none;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:7px}
+  details.adv > summary::-webkit-details-marker{display:none}
+  details.adv > summary::before{content:"▸";font-size:13px;transition:transform .15s}
+  details.adv[open] > summary::before{transform:rotate(90deg)}
+  details.adv > summary span{color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none;font-size:11.5px}
+  .adv-body{margin-top:13px}
+
+  .ptable{width:100%;border-collapse:collapse;font-size:12px}
+  .ptable th{font-size:11px;font-weight:600;color:var(--muted);padding:0 0 5px;text-align:right;line-height:1.3}
+  .ptable th:first-child{text-align:left;min-width:52px}
+  .ptable td{padding:3px 0 3px 6px}
+  .ptable td:first-child{padding-left:0;font-size:12.5px;color:var(--ink-2)}
+  .ptable .inp input{font-size:13px;padding:6px 7px}
+
+  .flags{display:flex;flex-direction:column;gap:7px;margin-top:14px}
+  .flag{font-size:12.5px;line-height:1.5;padding:8px 10px;border-radius:3px}
+  .flag b{font-weight:700;margin-right:5px}
+  .flag.ok{background:var(--good-soft);color:var(--good)}
+  .flag.warn{background:var(--warn-soft);color:var(--warn)}
+  .flag.info{background:var(--accent-soft);color:var(--accent)}
+  .flag.bad{background:var(--bad-soft);color:var(--bad)}
+
+  /* ---------- verdict ---------- */
+  .verdict{background:#0E2033;color:#EEF4F9;border-radius:4px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:center;box-shadow:var(--shadow)}
+  :root[data-theme="dark"] .verdict{background:#08131C;border:1px solid var(--hair)}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .verdict{background:#08131C;border:1px solid var(--hair)}}
+  @media (max-width:640px){.verdict{grid-template-columns:1fr;gap:14px}}
+  .verdict .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FB4D4;font-weight:600}
+  .verdict .name{font-family:"Noto Serif Thai",serif;font-weight:700;font-size:22px;color:#fff;margin-top:6px;line-height:1.3}
+  .verdict .big{font-size:31px;font-weight:600;color:#fff;letter-spacing:-.01em}
+  .verdict .small{font-size:12.5px;color:#AFC6D8;margin-top:4px}
+  .verdict .right{text-align:right}
+  @media (max-width:640px){.verdict .right{text-align:left}}
+
+  /* ---------- tables ---------- */
+  .scroll{overflow-x:auto}
+  table.data{border-collapse:collapse;width:100%;font-size:13.5px}
+  table.data th,table.data td{padding:8px 10px;text-align:right;white-space:nowrap}
+  table.data th:first-child,table.data td:first-child{text-align:left;white-space:normal;min-width:180px}
+  table.data thead th{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid var(--hair);text-transform:uppercase;vertical-align:bottom}
+  table.data tbody tr + tr td{border-top:1px solid var(--hair-soft)}
+  table.data tbody td.v{font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono","IBM Plex Sans Thai",monospace}
+  table.data tr.best td{background:var(--good-soft)}
+  table.data tr.best td:first-child{font-weight:700;box-shadow:inset 3px 0 0 var(--good)}
+  .rank{display:inline-block;min-width:22px;font-weight:700;color:var(--muted)}
+  tr.best .rank{color:var(--good)}
+  td.pos{color:var(--good);font-weight:600}
+  td.neg{color:var(--bad);font-weight:600}
+
+  table.dense{font-size:12.5px}
+  table.dense th,table.dense td{padding:7px 7px}
+  table.dense th:first-child,table.dense td:first-child{min-width:146px;max-width:220px}
+  table.dense thead th{white-space:normal;line-height:1.3}
+
+  .bartable td.bar-cell{width:34%;min-width:110px}
+  .bar{display:block;position:relative;height:9px;background:var(--surface-2);border:1px solid var(--hair-soft);border-radius:2px;overflow:hidden}
+  .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:1px;display:block}
+  tr.best .bar i{background:var(--good)}
+
+  .notes{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .notes li{font-size:12px;color:var(--muted);line-height:1.5;padding-left:14px;position:relative}
+  .notes li::before{content:"§";position:absolute;left:0;top:0;color:var(--accent);font-weight:600}
+
+  .kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--hair-soft)}
+  .kpi{background:var(--surface);padding:14px 16px}
+  .kpi .k{font-size:11.5px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;font-weight:600}
+  .kpi .v{font-size:21px;font-weight:600;font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono",monospace;margin-top:3px}
+  .kpi .v.pos{color:var(--good)}
+  .kpi .v.neg{color:var(--bad)}
+  .kpi .d{font-size:12px;color:var(--muted);margin-top:2px}
+
+  .offnote{padding:14px 16px;background:var(--surface-2);border-radius:3px;font-size:13px;color:var(--muted);line-height:1.55}
+
+  .cta{margin-top:22px;background:var(--surface);border:1px solid var(--hair);border-left:3px solid var(--accent);border-radius:4px;padding:20px 22px;box-shadow:var(--shadow)}
+  .cta h2{font-size:18px}
+  .cta p{margin-top:8px;font-size:14px;color:var(--ink-2);max-width:62ch}
+  .cta .lines{margin-top:14px;display:flex;flex-direction:column;gap:5px;font-size:13.5px}
+  .cta .lines div{display:flex;gap:10px;align-items:baseline}
+  .cta .lines b{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;color:var(--accent);flex:0 0 auto}
+
+  .dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:18px}
+  .dsec{margin-top:18px;padding-top:14px;border-top:1px solid var(--hair-soft)}
+  .dsec > h3{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;font-family:inherit}
+  .drow{display:grid;grid-template-columns:minmax(0,1fr) 150px 120px;gap:10px;align-items:center;padding:5px 0}
+  .drow + .drow{border-top:1px solid var(--hair-soft)}
+  .drow .lab{font-size:13px;color:var(--ink-2);line-height:1.4}
+  .drow .lab small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .drow .res{font-size:13px;text-align:right;font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono",monospace;color:var(--muted)}
+  .drow .res.cut{color:var(--warn);font-weight:600}
+  .drow .fixed{font-size:13px;text-align:right;color:var(--muted);padding-right:10px}
+  @media (max-width:640px){.drow{grid-template-columns:minmax(0,1fr) 110px;grid-template-areas:"lab inp" "res res"}
+    .drow .lab{grid-area:lab}.drow .res{grid-area:res;text-align:left}}
+  .dedout{margin-top:18px;padding:14px 16px;background:var(--accent-soft);border-radius:4px;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .dedout .k{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+  .dedout .v{font-size:25px;font-weight:600;color:var(--ink)}
+  .capnote{margin-top:12px;font-size:12px;line-height:1.5;padding:9px 11px;border-radius:3px;background:var(--warn-soft);color:var(--warn)}
+  .foot{margin-top:26px;padding-top:16px;border-top:1px solid var(--hair);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+
+</head>
+<body>
+<section class="gate" id="gate">
+  <div class="gate-card">
+    <div class="gate-top">
+      <div class="brandline">แป๊ะยิ้มเล่าเรื่อง</div>
+      <h1>จดบริษัทคุ้มไหม<br>และควรดึงเงินออกทางไหน</h1>
+      <p class="sub">เครื่องมือคำนวณประกอบ ebook “เมื่อไหร่ควรจดบริษัท และจดแล้วต้องทำอะไรบ้าง” — ปีภาษี 2569</p>
+    </div>
+    <div class="gate-body">
+      <ul class="gate-list">
+        <li>เทียบ 9 ทางเลือก บุคคลธรรมดา 3 แบบ บริษัท 5 แบบ และ หจก. ในหน้าเดียว</li>
+        <li>รองรับทั้งกิจการที่จด VAT และยังไม่จด</li>
+        <li>คิดเงินได้อื่นของแต่ละคน และภาษีที่ถูกหัก ณ ที่จ่ายระหว่างปีให้ด้วย</li>
+      </ul>
+      <div>
+        <label for="pw" style="font-size:13.5px;font-weight:600;display:block;margin-bottom:6px">กรอกรหัสผ่านจากหน้าสุดท้ายของ ebook</label>
+        <div class="pw-row">
+          <input id="pw" type="password" inputmode="text" autocomplete="off" placeholder="รหัสผ่าน" spellcheck="false" autocapitalize="off" autocorrect="off">
+          <button class="btn" id="pwBtn" type="button">เปิดใช้งาน</button>
+        </div>
+        <div class="pw-aux">
+          <button type="button" id="pwShow" class="linkbtn" aria-pressed="false">แสดงรหัสที่พิมพ์</button>
+          <span>พิมพ์เป็นภาษาไทยอยู่ก็ใส่ได้ ระบบแปลงให้เอง</span>
+        </div>
+        <p class="gate-err" id="pwErr" hidden>รหัสผ่านไม่ถูกต้อง — กด “แสดงรหัสที่พิมพ์” เพื่อดูว่าพิมพ์อะไรไป</p>
+      </div>
+      <p class="gate-note">ไฟล์นี้เป็นของผู้ซื้อ ebook เท่านั้น ห้ามเผยแพร่ต่อ · เป็นเครื่องมือประมาณการเบื้องต้น มิใช่คำแนะนำทางภาษีเฉพาะราย</p>
+    </div>
+    <noscript>
+      <p class="gate-err" style="padding:0 28px 24px">หน้านี้ต้องเปิดด้วยเบราว์เซอร์ (Chrome, Safari, Edge) ถ้าเปิดจากหน้าพรีวิวของ Google Drive หรือแอปไฟล์ ปุ่มจะกดไม่ติด</p>
+    </noscript>
+  </div>
+</section>
+
+<div class="wrap" id="app" hidden>
+  <header class="masthead">
+    <div>
+      <div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px">แป๊ะยิ้มเล่าเรื่อง</div>
+      <h1>จดบริษัทคุ้มไหม และควรดึงเงินออกทางไหน</h1>
+    </div>
+    <div class="meta">เวอร์ชันทดลองใช้ฟรี · อิงเครื่องคำนวณ 2.5 · ปีภาษี 2569<br>อัตราตาม ม.48 และ พ.ร.ฎ. (ฉบับที่ 530)</div>
+  </header>
+
+  <div class="cols">
+    <!-- ============ INPUTS ============ -->
+    <form class="inputs panel" id="form" autocomplete="off">
+      <div class="panel-hd"><h2>กรอกข้อมูลกิจการ</h2><span class="tag">เริ่มที่ 8 ช่อง</span></div>
+      <div class="panel-bd">
+
+        <fieldset class="group">
+          <legend>ตัวเลขกิจการ</legend>
+          <div class="fld">
+            <label for="revenue">รายได้ทั้งปี (ราคาก่อน VAT)</label>
+            <div class="inp"><input id="revenue" type="number" min="0" step="10000" value="10000000"><span class="unit">บาท</span></div>
+            <span class="hint">ยอดขายหรือค่าบริการรวมทั้งปี ถ้าจด VAT แล้วให้ใส่ราคาก่อนบวก VAT</span>
+          </div>
+          <div class="fld">
+            <label for="cost">ต้นทุนและค่าใช้จ่ายทั้งปี</label>
+            <div class="inp"><input id="cost" type="number" min="0" step="10000" value="8000000"><span class="unit">บาท</span></div>
+            <span class="hint">รวมทุกอย่างที่จ่ายจริง ยกเว้นเงินที่จ่ายให้เจ้าของหรือกรรมการ เพราะไฟล์จะคำนวณส่วนนั้นให้เอง</span>
+          </div>
+          <div class="fld">
+            <label for="deemed">อัตราหักค่าใช้จ่ายเหมา</label>
+            <div class="inp"><input id="deemed" type="number" min="0" max="100" step="1" value="60"><span class="unit">%</span></div>
+            <span class="hint">ใช้เฉพาะกรณีบุคคลธรรมดาเลือกหักเหมา อัตราตามประเภทกิจการ พ.ร.ฎ. (ฉบับที่ 11) ม.8 ส่วนใหญ่ขายของและผลิตสินค้าคือ 60%</span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>คนและค่าลดหย่อน</legend>
+          <div class="fld">
+            <label for="people">จำนวนคนที่ทำงานจริงและรับค่าตอบแทน</label>
+            <div class="inp"><input id="people" type="number" min="1" max="5" step="1" value="3"><span class="unit">คน</span></div>
+            <span class="hint">1–5 คน รวมเจ้าของ ต้องอายุ 20 ปีขึ้นไปและทำงานจริง ใส่เกินจำนวนคนที่ทำงานจริงไม่ได้ เป็นรายจ่ายต้องห้ามตาม ม.65 ตรี (8)</span>
+          </div>
+          <div class="fld">
+            <label for="deduct">ค่าลดหย่อนรวมต่อคน</label>
+            <div class="inp"><input id="deduct" type="number" min="0" step="1000" value="60000"><span class="unit">บาท</span></div>
+            <span class="hint">ส่วนตัว 60,000 บวกลดหย่อนอื่นที่ใช้ได้จริง เช่น ประกันชีวิต บิดามารดา บุตร ดอกเบี้ยบ้าน RMF ไฟล์ใช้ตัวเลขนี้กับทุกคนเท่ากัน</span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>ภาษีมูลค่าเพิ่ม</legend>
+          <div class="fld">
+            <label for="vatreg">จดทะเบียน VAT หรือไม่</label>
+            <div class="seg" id="vatreg" role="group">
+              <button type="button" data-v="1" aria-pressed="true">จดแล้ว</button>
+              <button type="button" data-v="0" aria-pressed="false">ยังไม่จด</button>
+            </div>
+            <span class="hint">รายได้เกิน 1.8 ล้านบาทต่อปี กฎหมายบังคับให้จดภายใน 30 วันนับแต่วันที่รายรับถึงเกณฑ์ ตาม ม.85/1 เลือก “ยังไม่จด” ได้เฉพาะกรณีรายได้ยังไม่ถึงเกณฑ์</span>
+          </div>
+          <div class="fld" id="wrapInv">
+            <label for="invshare">สัดส่วนต้นทุนที่มีใบกำกับภาษีเต็มรูป</label>
+            <div class="inp"><input id="invshare" type="number" min="0" max="100" step="5" value="0"><span class="unit">%</span></div>
+            <span class="hint">ต้นทุนส่วนที่ได้ใบกำกับภาษีแบบเต็มรูปเท่านั้นจึงนำภาษีซื้อมาเครดิตได้ ซื้อจากร้านที่ไม่จด VAT ไม่นับ</span>
+          </div>
+          <div class="fld" id="wrapRaise">
+            <label for="raise">ขึ้นราคาชดเชย VAT 7% ได้หรือไม่</label>
+            <div class="seg" id="raise" role="group">
+              <button type="button" data-v="1" aria-pressed="true">ขึ้นราคาได้</button>
+              <button type="button" data-v="0" aria-pressed="false">ขึ้นไม่ได้</button>
+            </div>
+            <span class="hint">ถ้าขึ้นราคาไม่ได้ เท่ากับต้องแบก VAT เอง รายได้ที่กิจการเก็บได้จริงจะเหลือ 100/107 ของยอดขาย</span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>ประกันสังคมและค่าบัญชี</legend>
+          <div class="fld">
+            <label for="sso">กรรมการต้องเข้าประกันสังคมหรือไม่</label>
+            <div class="seg" id="sso" role="group">
+              <button type="button" data-v="0" aria-pressed="true">ไม่เข้า</button>
+              <button type="button" data-v="1" aria-pressed="false">เข้า</button>
+            </div>
+            <span class="hint">กรรมการที่รับค่าตอบแทนตาม ม.40(2) ไม่ถือเป็นลูกจ้าง ไม่ต้องเข้าประกันสังคม แต่ถ้ารับเป็นเงินเดือนในฐานะลูกจ้างตาม ม.40(1) ต้องเข้า</span>
+          </div>
+          <div class="fld">
+            <label for="ssoamt">เงินสมทบประกันสังคมต่อคนต่อปี</label>
+            <div class="inp"><input id="ssoamt" type="number" min="0" step="1000" value="18000"><span class="unit">บาท</span></div>
+            <span class="hint">รวมส่วนนายจ้างและลูกจ้าง ใช้กับกรณีบริษัทเมื่อเลือก “เข้า” และใช้กับลูกจ้างในกรณีบุคคลธรรมดาเสมอ</span>
+          </div>
+          <div class="fld">
+            <label for="acctP">ค่าทำบัญชี บุคคลธรรมดา</label>
+            <div class="inp"><input id="acctP" type="number" min="0" step="1000" value="30000"><span class="unit">บาท/ปี</span></div>
+            <span class="hint">ถ้าจด VAT ต้องทำรายงานภาษีซื้อ-ขายตาม ม.87 ค่าบริการสูงกว่า ถ้ายังไม่จด ทำแค่รายงานเงินสดรับ-จ่ายตามประกาศอธิบดีฯ ฉบับที่ 161 ถูกกว่ามาก ให้ใส่ตัวเลขที่ตรงกับกรณีของท่าน</span>
+          </div>
+          <div class="fld">
+            <label for="acctL">ค่าทำบัญชีและสอบบัญชี หจก.</label>
+            <div class="inp"><input id="acctL" type="number" min="0" step="1000" value="30000"><span class="unit">บาท/ปี</span></div>
+            <span class="hint">ใช้ใบเสนอราคาจริง หจก. ขนาดเล็กอาจใช้ผู้สอบบัญชีภาษีอากรแทนผู้สอบบัญชีรับอนุญาตได้ ค่าใช้จ่ายจึงถูกกว่าบริษัท</span>
+          </div>
+          <div class="fld">
+            <label for="acctC">ค่าทำบัญชีและสอบบัญชี บริษัท</label>
+            <div class="inp"><input id="acctC" type="number" min="0" step="1000" value="45000"><span class="unit">บาท/ปี</span></div>
+            <span class="hint">บริษัทจำกัดต้องใช้ผู้สอบบัญชีรับอนุญาตทุกกรณี ไม่มีข้อยกเว้นตามขนาด</span>
+          </div>
+        </fieldset>
+
+        <!-- ================= ADVANCED ================= -->
+        <details class="adv" id="advOther">
+          <summary>สัดส่วนหุ้น เงินได้อื่น และค่าลดหย่อนรายคน <span>ไม่กรอก = แบ่งเท่ากันทุกคน</span></summary>
+          <div class="adv-body">
+            <p class="hint" style="margin-bottom:10px">
+              กรอกเฉพาะเงินได้จากแหล่งอื่นนอกกิจการนี้ เช่น เงินเดือนประจำ ค่าเช่า ดอกเบี้ย รับจ้างอื่น
+              <b>ให้หักค่าใช้จ่ายของเงินได้ก้อนนั้นมาก่อนแล้ว แต่ยังไม่ต้องหักค่าลดหย่อน</b>
+              เพราะค่าลดหย่อนมีช่องแยกอยู่แล้วด้านบน
+            </p>
+            <p class="hint" style="margin-bottom:12px">
+              ตัวอย่าง มีบ้านให้เช่าปีละ 240,000 บาท เป็นเงินได้ ม.40(5) หักเหมาได้ 30% เหลือ 168,000 ให้กรอก 168,000
+            </p>
+            <table class="ptable">
+              <thead><tr><th></th><th>สัดส่วน<br>หุ้น %</th><th>สัดส่วน<br>ค่าตอบแทน %</th><th>เงินได้อื่น<br>(บาท/ปี)</th><th>ค่าลดหย่อน<br>ของคนนี้</th><th>ค่าใช้จ่ายเหมา<br>40(1)(2) ที่ใช้แล้ว</th></tr></thead>
+              <tbody id="personRows"></tbody>
+            </table>
+            <p class="hint" style="margin-top:9px">
+              <button type="button" class="linkbtn" id="evenBtn">แบ่งหุ้นเท่ากันทุกคน</button>
+              &nbsp;· เงินปันผลต้องจ่ายตามสัดส่วนหุ้น ตาม ป.พ.พ. ม.1200 ส่วนค่าตอบแทนจ่ายตามงานที่ทำจริง ไม่ต้องตรงกับสัดส่วนหุ้น จึงแยกเป็นสองช่อง
+              ใครไม่ได้ทำงานให้ใส่สัดส่วนค่าตอบแทน 0 เพราะจ่ายค่าตอบแทนให้คนที่ไม่ได้ทำงานเป็นรายจ่ายต้องห้ามตาม ม.65 ตรี (8)<br>ช่องค่าลดหย่อนของคนนี้ ใส่เฉพาะคนที่ไม่เท่ากับค่ากลางด้านบน ใส่ 0 หรือปล่อยว่างไว้ ระบบจะใช้ค่ากลางให้เอง
+            </p>
+            <p class="hint" style="margin-top:11px">
+              ช่องขวา ใส่เฉพาะกรณีเงินได้อื่นเป็น <b>เงินเดือนหรือค่าตอบแทนกรรมการจากที่อื่น</b>
+              เพราะค่าใช้จ่ายเหมา 50% เพดาน 100,000 บาท ของเงินได้ ม.40(1) และ ม.40(2)
+              เป็นเพดาน<b>รวมทุกแหล่ง</b> ไม่ใช่แหล่งละแสน ถ้าใช้ไปหมดแล้วให้ใส่ 100,000
+              ถ้าเงินได้อื่นเป็นค่าเช่า ดอกเบี้ย หรือรายได้จากธุรกิจ ให้ใส่ 0
+            </p>
+          </div>
+        </details>
+
+        <details class="adv" id="advWht">
+          <summary>ภาษีถูกหัก ณ ที่จ่าย <span>ไม่โดนหักก็ข้ามได้</span></summary>
+          <div class="adv-body">
+            <p class="hint" style="margin-bottom:12px">
+              ภาษีหัก ณ ที่จ่าย <b>ไม่ใช่ต้นทุนเพิ่ม</b> เป็นภาษีที่จ่ายล่วงหน้า นำไปเครดิตกับภาษีปลายปีได้เต็มจำนวน
+              จึงไม่กระทบตารางเปรียบเทียบด้านขวา แต่มีผลกับกระแสเงินสดและการขอคืน
+            </p>
+            <div class="fld">
+              <label for="whtshare">สัดส่วนรายได้ที่ถูกหัก ณ ที่จ่าย</label>
+              <div class="inp"><input id="whtshare" type="number" min="0" max="100" step="5" value="0"><span class="unit">%</span></div>
+              <span class="hint">ขายของให้ลูกค้าทั่วไปมักไม่ถูกหัก ส่วนงานบริการหรือรับจ้างที่ลูกค้าเป็นบริษัทหรือหน่วยงานรัฐมักถูกหักเกือบทั้งหมด</span>
+            </div>
+            <div class="fld">
+              <label for="whtrate">อัตราที่ถูกหัก</label>
+              <div class="inp"><input id="whtrate" type="number" min="0" max="10" step="0.5" value="3"><span class="unit">%</span></div>
+              <span class="hint">ค่าบริการ ค่าจ้างทำของ และค่าโฆษณา ส่วนใหญ่ 3% ค่าเช่าอสังหาริมทรัพย์ 5% ค่าขนส่ง 1%</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="adv" id="advSme">
+          <summary>ทางเลือกกำหนดเองและสถานะ SME <span>ปกติไม่ต้องแก้</span></summary>
+          <div class="adv-body">
+            <div class="fld">
+              <label for="custom">ค่าตอบแทนรวมทั้งปีที่อยากลอง</label>
+              <div class="inp"><input id="custom" type="number" min="0" step="10000" value="1500000"><span class="unit">บาท</span></div>
+              <span class="hint">ใช้กับทางเลือก จ. ในตารางบริษัท ใส่ตัวเลขที่อยากทดลองแล้วดูว่าเหลือเงินถึงมือเท่าไหร่</span>
+            </div>
+            <div class="fld">
+              <label for="sme">บริษัทเข้าเกณฑ์ SME หรือไม่</label>
+              <div class="seg" id="sme" role="group">
+                <button type="button" data-v="1" aria-pressed="true">เข้าเกณฑ์</button>
+                <button type="button" data-v="0" aria-pressed="false">ไม่เข้าเกณฑ์</button>
+              </div>
+              <span class="hint">SME ต้องเข้าเงื่อนไข 2 ข้อพร้อมกัน คือทุนชำระแล้วไม่เกิน 5 ล้านบาท <b>และ</b> รายได้ไม่เกิน 30 ล้านบาทต่อปี ถ้าไม่เข้าเกณฑ์จะเสียภาษี 20% ตั้งแต่บาทแรก ไม่มียกเว้นกำไร 300,000 แรก สถานะนี้ดูเป็นรายรอบบัญชี ควรทบทวนทุกปี</span>
+            </div>
+          </div>
+        </details>
+
+        <div class="flags" id="flags"></div>
+      </div>
+    </form>
+
+    <!-- ============ RESULTS ============ -->
+    <main>
+      <div class="verdict">
+        <div>
+          <div class="kicker">ทางที่เงินเหลือถึงมือมากที่สุด</div>
+          <div class="name" id="bestName">—</div>
+          <div class="small" id="bestNote">—</div>
+        </div>
+        <div class="right">
+          <div class="big num" id="bestAmt">—</div>
+          <div class="small">เงินเหลือถึงมือต่อปี หลังหักภาษี ค่าบัญชี และประกันสังคม</div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px">
+        <div class="kpi-row">
+          <div class="kpi"><div class="k">กำไรก่อนจ่ายเจ้าของ</div><div class="v num" id="kProfit">—</div><div class="d" id="kProfitD">—</div></div>
+          <div class="kpi"><div class="k">นิติบุคคล − บุคคลธรรมดา</div><div class="v num" id="kGap">—</div><div class="d" id="kGapD">—</div></div>
+          <div class="kpi"><div class="k">ห่างจากทางที่แย่ที่สุด</div><div class="v num" id="kSpread">—</div><div class="d">เลือกผิดทาง เสียเท่านี้ต่อปี</div></div>
+          <div class="kpi"><div class="k">VAT นำส่งต่อปี</div><div class="v num" id="kVat">—</div><div class="d" id="kVatD">เท่ากันทุกทางเลือก</div></div>
+        </div>
+      </div>
+
+      <div class="panel" id="toolbarPanel">
+        <div class="panel-bd" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <button type="button" class="linkbtn" id="btnCopy">คัดลอกผลสรุป</button>
+          <button type="button" class="linkbtn" id="btnPrint">พิมพ์ / บันทึกเป็น PDF</button>
+          <button type="button" class="linkbtn" id="btnReset">ล้างค่า เริ่มใหม่</button>
+          <span class="hint" id="saveHint" style="margin-left:auto"></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>เรียงลำดับทั้ง 9 ทางเลือก</h2><span class="tag">เงินเหลือถึงมือ / ปี</span></div>
+        <div class="panel-bd">
+          <div class="scroll">
+            <table class="data bartable">
+              <thead><tr><th>ทางเลือก</th><th>ภาษีรวม<br>ทั้งปี</th><th>ค่าทำบัญชี<br>และสอบบัญชี</th><th>จ่ายรวม<br>ทั้งปี</th><th>เงินเหลือถึงมือ</th><th class="bar-cell"></th><th>อันดับ</th></tr></thead>
+              <tbody id="rankBody"></tbody>
+            </table>
+          </div>
+          <div id="paidNote" class="flag"></div>
+          <ul class="notes">
+            <li>“จ่ายรวมทั้งปี” คือเงินที่ออกจากกระเป๋าจริง = ภาษีทุกชนิด + ค่าทำบัญชีและสอบบัญชี + ประกันสังคม ภาษีที่ถูกกว่าแต่ค่าบัญชีแพงกว่า อาจจ่ายรวมมากกว่าก็ได้</li>
+            <li>ค่าทำบัญชีและสอบบัญชีเป็นรายจ่ายของกิจการ หักก่อนคำนวณภาษีได้ ตารางนี้หักให้แล้ว ยกเว้นทางเลือกหักเหมาที่หักซ้ำไม่ได้เพราะอัตราเหมาคลุมค่าใช้จ่ายทุกอย่างไว้แล้ว</li>
+            <li>ตัวเลขนี้ยังไม่ได้หักภาษีที่ถูกหัก ณ ที่จ่าย เพราะภาษีส่วนนั้นเครดิตคืนได้ ไม่ใช่ต้นทุน ดูผลกระแสเงินสดที่ตารางด้านล่าง</li>
+            <li>บริษัทนำผลขาดทุนไปหักกำไรปีถัดไปได้ไม่เกิน 5 รอบบัญชีตาม ม.65 ตรี (12) ส่วนบุคคลธรรมดาทำไม่ได้ ธุรกิจที่ปีแรกขาดทุนหนัก ข้อนี้อาจสำคัญกว่าส่วนต่างภาษีในปีเดียว</li>
+            <li>ยังไม่รวมค่าใช้จ่ายครั้งเดียวตอนจดทะเบียนและตอนเลิกกิจการ ซึ่งฝั่งนิติบุคคลสูงกว่าบุคคลธรรมดามาก</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>บริษัท — 5 วิธีดึงเงินออก</h2><span class="tag">แบ่งค่าตอบแทนเท่ากันทุกคน</span></div>
+        <div class="panel-bd">
+          <div class="scroll">
+            <table class="data dense">
+              <thead><tr>
+                <th>ทางเลือก</th><th>ค่าตอบแทน<br>รวม</th><th>เฉลี่ยต่อคน<br>ต่อเดือน</th><th>ภาษี<br>นิติบุคคล</th>
+                <th>ภาษีปันผล<br>หัก ณ ที่จ่าย</th><th>ภาษีบุคคล<br>สุทธิ</th><th>รวม<br>ภาษี</th><th>ประกัน<br>สังคม</th><th>ค่าบัญชี<br>และสอบบัญชี</th><th>จ่ายรวม<br>ทั้งปี</th><th>เงินเหลือ<br>ถึงมือ</th>
+              </tr></thead>
+              <tbody id="coBody"></tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li id="creditNote">—</li>
+            <li>ทางเลือก ข. ต้องนำเงินปันผลมารวมคำนวณใน ภ.ง.ด.90 ปลายปีจึงจะได้เครดิตตาม ม.47 ทวิ ปันผลจากกำไร 300,000 แรกที่ได้รับยกเว้นภาษีนิติบุคคล ไม่มีเครดิต</li>
+            <li>ค่าตอบแทนต้องสมเหตุสมผลกับงานที่ทำจริง ส่วนที่จ่ายเกินสมควรเป็นรายจ่ายต้องห้ามตาม ม.65 ตรี (8)</li>
+            <li>ห้ามดึงเงินบริษัทไปใช้นอก 5 ทางนี้ จะกลายเป็นเงินให้กู้ยืมแก่กรรมการ และอาจถูกประเมินดอกเบี้ยตาม ม.65 ทวิ (4)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>แต่ละคนได้เท่าไหร่</h2><span class="tag" id="ppTag">—</span></div>
+        <div class="panel-bd">
+          <div class="scroll">
+            <table class="data">
+              <thead><tr><th>ผู้ถือหุ้น</th><th>สัดส่วนหุ้น</th><th>สัดส่วนค่าตอบแทน</th><th>ค่าตอบแทน</th><th>เงินปันผล</th><th>ภาษีบุคคล</th><th>เงินเหลือถึงมือ</th></tr></thead>
+              <tbody id="ppBody"></tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li>เงินปันผลแบ่งตามสัดส่วนหุ้นตาม ป.พ.พ. ม.1200 ส่วนค่าตอบแทนแบ่งตามสัดส่วนค่าตอบแทนที่กรอก ซึ่งควรสะท้อนงานที่แต่ละคนทำจริง ไม่ต้องตรงกับสัดส่วนหุ้น</li>
+            <li>หักค่าทำบัญชีและประกันสังคมของแต่ละคนออกแล้ว ยอดรวมทุกคนจึงเท่ากับเงินเหลือถึงมือของทางเลือกนี้</li>
+            <li>ภาษีบุคคลติดลบแปลว่าได้เงินคืน เกิดได้เฉพาะทางเลือก ข. ที่ขอเครดิตภาษีเงินปันผลตาม ม.47 ทวิ</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>บุคคลธรรมดา — 3 แบบ</h2><span class="tag" id="peTag">—</span></div>
+        <div class="panel-bd">
+          <div class="scroll">
+            <table class="data">
+              <thead><tr><th>รายการ</th><th>ก. หักเหมา</th><th>ข. ตามจริง คนเดียว</th><th>ค. ตามจริง + จ้างคนที่เหลือ</th></tr></thead>
+              <tbody id="peBody"></tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li>ภาษีขั้นต่ำ 0.5% ของรายได้ตาม ม.48(2) ใช้กับเจ้าของ แม้กำไรจะต่ำ ยกเว้นคำนวณแล้วไม่เกิน 5,000 บาท</li>
+            <li>ลูกจ้างทุกคนต้องทำงานจริง ขึ้นทะเบียนประกันสังคม และยื่น ภ.ง.ด.1 ทุกเดือน</li>
+            <li id="bookNote">—</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>ภาษีถูกหัก ณ ที่จ่าย — จ่ายเพิ่มหรือขอคืน</h2><span class="tag" id="whtTag">—</span></div>
+        <div class="panel-bd" id="whtBox"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>เพดานเงินเดือนกรรมการ</h2><span class="tag">ตั้งได้ถึงขั้นไหนจึงยังคุ้มกว่าปันผล</span></div>
+        <div class="panel-bd">
+          <div class="kpi-row" style="margin:-16px -16px 16px;border-bottom:1px solid var(--hair-soft)">
+            <div class="kpi"><div class="k">กำไรบริษัทอยู่ช่วง</div><div class="v" id="sBracket" style="font-size:19px">—</div></div>
+            <div class="kpi"><div class="k">ภาระรวมถ้าจ่ายผ่านปันผล</div><div class="v" id="sBurden" style="font-size:19px">—</div></div>
+            <div class="kpi"><div class="k">เพดานเงินเดือนต่อคน</div><div class="v num" id="sCeil" style="font-size:19px">—</div><div class="d" id="sCeilM">—</div></div>
+          </div>
+          <div class="scroll">
+            <table class="data">
+              <thead><tr><th>ขั้นภาษีบุคคล</th><th>เงินได้สุทธิสูงสุด</th><th>เงินเดือนสูงสุดต่อปี</th><th>ต่อเดือน</th></tr></thead>
+              <tbody id="salBody"></tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li>ตารางใช้ค่าลดหย่อนตามที่กรอก และสมมติหักค่าใช้จ่ายเงินเดือนเต็มเพดาน 100,000 บาท ตาม ม.42 ทวิ ไม่ได้รวมเงินได้อื่นรายคน</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>VAT และผลของใบกำกับภาษีซื้อ</h2><span class="tag">ผลเท่ากันทั้งบุคคลและนิติบุคคล</span></div>
+        <div class="panel-bd" id="vatBox"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-hd"><h2>หจก. เทียบ บริษัทจำกัด</h2><span class="tag">ภาษีเท่ากัน ต่างที่ค่าสอบบัญชีและความรับผิด</span></div>
+        <div class="panel-bd">
+          <div class="scroll">
+            <table class="data">
+              <thead><tr><th>รายการ</th><th>หจก.</th><th>บริษัทจำกัด</th></tr></thead>
+              <tbody id="lpBody"></tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li>หจก. จ่ายเงินเดือนหุ้นส่วนเป็นรายจ่ายได้ เว้นส่วนที่เกินสมควร (ม.65 ตรี (8)) แต่การถอนเงินโดยไม่มีค่าตอบแทนเป็นรายจ่ายไม่ได้ (ม.65 ตรี (7))</li>
+            <li>ธุรกิจที่มีความเสี่ยงด้านหนี้สินสูง ส่วนต่างค่าบัญชีหลักหมื่นอาจไม่คุ้มกับความเสี่ยงของทรัพย์สินส่วนตัว</li>
+          </ul>
+        </div>
+      </div>
+
+
+      <div class="panel">
+        <div class="panel-hd"><h2>เครื่องคำนวณค่าลดหย่อน</h2><span class="tag">ปีภาษี 2569 · ข้อมูล ณ 29 ก.ย. 2569</span></div>
+        <div class="panel-bd">
+          <details class="adv" id="advDed" style="margin-top:0;padding-top:0;border-top:0">
+            <summary>เปิดเครื่องคำนวณค่าลดหย่อน <span>กรอกทีละคน แล้วส่งค่าเข้าตารางรายคน</span></summary>
+            <div class="adv-body">
+              <div class="dgrid">
+                <div class="fld">
+                  <label for="dPerson">คำนวณของคนที่</label>
+                  <div class="seg" id="dPerson" role="group">
+                    <button type="button" data-v="1" aria-pressed="true">1</button>
+                    <button type="button" data-v="2" aria-pressed="false">2</button>
+                    <button type="button" data-v="3" aria-pressed="false">3</button>
+                    <button type="button" data-v="4" aria-pressed="false">4</button>
+                    <button type="button" data-v="5" aria-pressed="false">5</button>
+                  </div>
+                </div>
+                <div class="fld">
+                  <label for="dIncome">เงินได้พึงประเมินทั้งปีของคนนี้</label>
+                  <div class="inp"><input id="dIncome" type="number" min="0" step="10000" value="0"><span class="unit">บาท</span></div>
+                  <span class="hint">ใช้คำนวณเพดานที่คิดเป็น % ของรายได้ เช่น RMF 30% PVD 15% ประกันบำนาญ 15% ThaiESG 30%</span>
+                </div>
+                <div class="fld">
+                  <label for="dExpense">ค่าใช้จ่ายที่หักได้ของคนนี้</label>
+                  <div class="inp"><input id="dExpense" type="number" min="0" step="10000" value="100000"><span class="unit">บาท</span></div>
+                  <span class="hint">ใช้คำนวณเพดานเงินบริจาค 10% เงินเดือนและค่าตอบแทนกรรมการหักได้ 50% ไม่เกิน 100,000</span>
+                </div>
+              </div>
+              <div id="dedForm"></div>
+              <div class="dedout">
+                <div>
+                  <div class="k">ค่าลดหย่อนรวมของคนที่ <span id="dWho">1</span></div>
+                  <div class="v num" id="dTotal">60,000</div>
+                </div>
+                <button type="button" class="btn" id="dApply">ใส่ค่านี้ให้คนที่ <span id="dWho2">1</span></button>
+              </div>
+              <div id="dCapNotes"></div>
+              <ul class="notes">
+                <li>รายการที่มีเงื่อนไข เช่น อายุบิดามารดา ปีเกิดของบุตร หรือการเป็น e-donation ไฟล์ตรวจให้ไม่ได้ ผู้กรอกต้องตรวจเองว่าเข้าเงื่อนไขจริง</li>
+                <li>ค่าติดตั้งกล้องวงจรปิดในเขตพัฒนาพิเศษ และค่าลงทุนเพื่อการอนุรักษ์พลังงาน 1.5 เท่า เป็นการหัก<b>ค่าใช้จ่าย</b> ไม่ใช่ค่าลดหย่อน ไฟล์นี้จึงไม่รวมให้ ต้องไปหักในขั้นตอนคำนวณค่าใช้จ่ายแทน</li>
+                <li>ปีภาษี 2569 ไม่มีมาตรการ Easy E-Receipt</li>
+                <li>เพดานทั้งหมดอ้างอิงข้อมูล ณ วันที่ 29 กันยายน 2569 ควรตรวจสอบกับประกาศกรมสรรพากรอีกครั้งก่อนใช้จริง เพราะค่าลดหย่อนเปลี่ยนทุกปี</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="cta">
+        <h2>ตัวเลขออกมาแล้ว ขั้นต่อไปคือทำให้เอกสารรองรับได้จริง</h2>
+        <p>เครื่องมือนี้ตอบว่า “ทางไหนคุ้มที่สุด” แต่ไม่ได้ตอบว่าสัญญา มติที่ประชุม และใบสำคัญจ่ายของคุณพร้อมให้สรรพากรตรวจหรือยัง ถ้าอยากให้ดูตัวเลขจริงของกิจการคุณ</p>
+        <div class="lines">
+          <div><b>1,500</b><span>ปรึกษาทางโทรศัพท์ 1 ชั่วโมง ตอบคำถามเฉพาะหน้า</span></div>
+          <div><b>4,900</b><span>ปรึกษา + รายงานวิเคราะห์เปรียบเทียบโครงสร้างภาษีของกิจการคุณ</span></div>
+          <div><b>8,900</b><span>เคสซับซ้อน ย้อนหลังหลายปี หรือมีหลายบริษัท พร้อมแผนดำเนินการ</span></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span>แป๊ะยิ้มเล่าเรื่อง — ภาษีที่คุณกลัว กับภาษีที่กินเงินคุณจริง มักไม่ใช่ตัวเดียวกัน</span>
+        <span>เครื่องมือประมาณการเบื้องต้น มิใช่คำแนะนำทางภาษีเฉพาะราย · ผู้จัดทำมิใช่ผู้สอบบัญชีรับอนุญาต</span>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- password gate ---------- */
+  var KEY = "cGFleWltMjU2OQ==";              // paeyim2569
+  var STORE = "pyj-calc-unlocked-v1";
+  var gate = document.getElementById("gate");
+  var app  = document.getElementById("app");
+  var pw   = document.getElementById("pw");
+  var pwErr= document.getElementById("pwErr");
+
+  function unlock(remember){
+    gate.hidden = true; app.hidden = false;
+    if(remember){ try{ localStorage.setItem(STORE,"1"); }catch(e){} }
+    recalc();
+  }
+  var THAI_KEY = {"ๆ":"q","ไ":"w","ำ":"e","พ":"r","ะ":"t","ั":"y","ี":"u","ร":"i","น":"o","ย":"p",
+    "ฟ":"a","ห":"s","ก":"d","ด":"f","เ":"g","้":"h","่":"j","า":"k","ส":"l","ว":";",
+    "ผ":"z","ป":"x","แ":"c","อ":"v","ิ":"b","ื":"n","ท":"m","ม":",","ใ":".","ฝ":"/",
+    "ๅ":"1","/":"2","_":"3","ภ":"4","ถ":"5","ุ":"6","ึ":"7","ค":"8","ต":"9","จ":"0"};
+  function clean(s){ return (s||"").replace(/\s+/g,"").toLowerCase(); }
+  function fromThai(s){ var o=""; for(var i=0;i<s.length;i++){ var c=s.charAt(i); o += (THAI_KEY[c]!==undefined?THAI_KEY[c]:c); } return o; }
+  function matches(s){ try{ return btoa(s)===KEY; }catch(e){ return false; } }
+  function tryUnlock(){
+    var raw = clean(pw.value);
+    if(matches(raw) || matches(clean(fromThai(raw)))){ pwErr.hidden = true; unlock(true); }
+    else { pwErr.hidden = false; pw.select(); }
+  }
+  document.getElementById("pwBtn").addEventListener("click", tryUnlock);
+  pw.addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); tryUnlock(); } });
+  document.getElementById("pwShow").addEventListener("click", function(){
+    var shown = pw.type === "text";
+    pw.type = shown ? "password" : "text";
+    this.setAttribute("aria-pressed", shown ? "false" : "true");
+    this.textContent = shown ? "แสดงรหัสที่พิมพ์" : "ซ่อนรหัส";
+    pw.focus();
+  });
+
+  /* ---------- helpers ---------- */
+  var f0 = new Intl.NumberFormat("th-TH",{maximumFractionDigits:0});
+  function money(n){ if(!isFinite(n)) n = 0; return f0.format(Math.round(n)); }
+  function signed(n){ return (n < 0 ? "−" : "+") + money(Math.abs(n)); }
+  /* อ่านค่าจากช่องกรอก
+     - ตัดคอมมาและช่องว่างออก เผื่อคนก๊อปตัวเลขมาจาก Excel แล้ววาง
+     - ปัดค่าติดลบเป็น 0 ทุกช่องยกเว้นช่องที่อนุญาตให้ติดลบได้ (ตอนนี้ไม่มี)
+       เพราะ min="0" ใน HTML กันแค่ตอนส่งฟอร์ม ไม่ได้กันตอนพิมพ์ */
+  function num(id, allowNeg){
+    var el = document.getElementById(id); if(!el) return 0;
+    var raw = String(el.value == null ? "" : el.value).replace(/[,\s ]/g, "");
+    var v = parseFloat(raw);
+    if(!isFinite(v)) return 0;
+    return allowNeg ? v : Math.max(0, v);
+  }
+
+  /* per-person rows */
+  var MAXP = 5;
+  (function buildRows(){
+    var html = "";
+    for(var i=1;i<=MAXP;i++){
+      html += '<tr id="prow'+i+'"><td>คนที่ '+i+'</td>'+
+        '<td><span class="inp"><input id="share'+i+'" type="number" min="0" max="100" step="1" value="0"></span></td>'+
+        '<td><span class="inp"><input id="work'+i+'" type="number" min="0" max="100" step="1" value="0"></span></td>'+
+        '<td><span class="inp"><input id="other'+i+'" type="number" min="0" step="10000" value="0"></span></td>'+
+        '<td><span class="inp"><input id="ded'+i+'" type="number" min="0" step="10000" value="0"></span></td>'+
+        '<td><span class="inp"><input id="cap'+i+'" type="number" min="0" max="100000" step="10000" value="0"></span></td></tr>';
+    }
+    document.getElementById("personRows").innerHTML = html;
+  })();
+
+  /* เติมสัดส่วนหุ้นให้เท่ากันตามจำนวนคน */
+  function fillEven(){
+    var n = Math.min(MAXP, Math.max(1, Math.round(num("people"))));
+    var each = Math.round(100/n*100)/100;
+    for(var i=1;i<=MAXP;i++){
+      var v = (i<=n) ? (i===n ? Math.round((100-each*(n-1))*100)/100 : each) : 0;
+      document.getElementById("share"+i).value = v;
+      document.getElementById("work"+i).value  = v;
+    }
+  }
+  function sharesAreBlank(){
+    var s = 0;
+    for(var i=1;i<=MAXP;i++){ s += Math.max(0, num("share"+i)) + Math.max(0, num("work"+i)); }
+    return s <= 0;
+  }
+  document.getElementById("evenBtn").addEventListener("click", function(){ fillEven(); recalc(); });
+  document.getElementById("people").addEventListener("change", function(){
+    if(sharesAreBlank()) return;   /* ปล่อยให้ระบบเฉลี่ยเองถ้ายังไม่เคยกรอก */
+    fillEven(); recalc();
+  });
+
+  var segState = {raise:1, sso:0, sme:1, vatreg:1};
+  function wireSeg(id){
+    var box = document.getElementById(id);
+    box.addEventListener("click", function(e){
+      var b = e.target.closest("button"); if(!b) return;
+      Array.prototype.forEach.call(box.querySelectorAll("button"), function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      segState[id] = parseInt(b.getAttribute("data-v"), 10);
+      recalc();
+    });
+  }
+  ["raise","sso","sme","vatreg"].forEach(wireSeg);
+  /* การคำนวณหนึ่งรอบต้องสร้างตารางผลลัพธ์ใหม่ 8 ตาราง วัดบนมือถือกลางๆ ได้ราว 140 ms
+     ของเดิมสั่งคำนวณทุกตัวอักษรที่พิมพ์ จอจึงกระตุก โดยเฉพาะตอนลบแล้วพิมพ์ใหม่
+     แก้เป็น: รอให้หยุดพิมพ์ 130 ms แล้วคำนวณรอบเดียว
+     แต่ถ้าพิมพ์ยาวไม่หยุด ก็บังคับคำนวณให้ทุก 450 ms เพื่อให้ผลไม่ค้าง
+     ช่องกรอกเองไม่ถูกบล็อกเลย พิมพ์ลื่นตลอด */
+  var _calcT = 0, _calcFirst = 0;
+  var QUIET_MS = 130, MAX_WAIT_MS = 450;
+  function recalcSoon(){
+    var now = Date.now();
+    if(!_calcFirst) _calcFirst = now;
+    if(now - _calcFirst >= MAX_WAIT_MS){
+      if(_calcT){ clearTimeout(_calcT); _calcT = 0; }
+      _calcFirst = 0;
+      recalc();
+      return;
+    }
+    if(_calcT) clearTimeout(_calcT);
+    _calcT = setTimeout(function(){ _calcT = 0; _calcFirst = 0; recalc(); }, QUIET_MS);
+  }
+  document.getElementById("form").addEventListener("input", recalcSoon);
+  /* เปลี่ยนสวิตช์ จำนวนคน หรือกดปุ่ม ให้เห็นผลทันที ไม่ต้องรอ */
+  document.getElementById("form").addEventListener("change", function(){
+    if(_calcT){ clearTimeout(_calcT); _calcT = 0; }
+    _calcFirst = 0; recalc();
+  });
+
+  /* ---------- tax engine ---------- */
+  var PIT_BASE = [0,150000,300000,500000,750000,1000000,2000000,5000000];
+  var PIT_DIFF = [0,0.05,0.05,0.05,0.05,0.05,0.05,0.05];
+  var CIT_BASE = [0,300000,3000000];
+  var CIT_DIFF = [0,0.15,0.05];
+
+  function bracket(x, base, diff){
+    var t = 0;
+    for(var i=0;i<base.length;i++){ if(x > base[i]) t += (x - base[i]) * diff[i]; }
+    return t;
+  }
+  function PIT(x){ return bracket(x, PIT_BASE, PIT_DIFF); }
+  function CIT(x, isSme){ return isSme ? bracket(x, CIT_BASE, CIT_DIFF) : Math.max(0, x) * 0.2; }
+
+  function model(){
+    var revenue = num("revenue"), cost = num("cost");
+    var deemed  = num("deemed")/100, people = Math.min(MAXP, Math.max(1, Math.round(num("people"))));
+    var deduct  = num("deduct"), invShare = num("invshare")/100;
+    var ssoAmt  = num("ssoamt"), acctP = num("acctP"), acctL = num("acctL"), acctC = num("acctC");
+    var custom  = num("custom");
+    var canRaise = segState.raise, ssoFlag = segState.sso;
+    var isSme = segState.sme === 1, vatReg = segState.vatreg === 1;
+    var whtShare = num("whtshare")/100, whtRate = num("whtrate")/100;
+
+    var other = [], usedCap = [], ded = [], rawShare = [], rawWork = [], shareSum = 0, workSum = 0, i;
+    for(i=1;i<=MAXP;i++){
+      var dv = i<=people ? Math.max(0, num("ded"+i)) : 0;
+      ded.push(dv > 0 ? dv : deduct);
+      other.push(i<=people ? Math.max(0, num("other"+i)) : 0);
+      usedCap.push(i<=people ? Math.min(100000, Math.max(0, num("cap"+i))) : 0);
+      var s = i<=people ? Math.max(0, num("share"+i)) : 0;
+      var w = i<=people ? Math.max(0, num("work"+i)) : 0;
+      rawShare.push(s); shareSum += s;
+      rawWork.push(w);  workSum  += w;
+    }
+    /* ไม่ได้กรอก หรือกรอกไม่ครบ 100 ให้ถือว่าแบ่งเท่ากัน */
+    var share = [], work = [];
+    for(i=0;i<MAXP;i++){
+      share.push(i < people ? (shareSum > 0 ? rawShare[i]/shareSum : 1/people) : 0);
+      work.push( i < people ? (workSum  > 0 ? rawWork[i]/workSum   : 1/people) : 0);
+    }
+
+    var inputVat   = vatReg ? cost * invShare * 7/107 : 0;
+    var taxRevenue = vatReg ? (canRaise === 1 ? revenue : revenue * 100/107) : revenue;
+    var profit     = taxRevenue - (cost - inputVat);
+    var minTax     = (taxRevenue * 0.005 > 5000) ? taxRevenue * 0.005 : 0;
+    var wht        = taxRevenue * whtShare * whtRate;
+
+    /* expense deduction for employment-type income, respecting the shared 100,000 cap */
+    function empDeduct(amount, i){
+      return Math.min(amount * 0.5, Math.max(0, 100000 - usedCap[i]));
+    }
+
+    /* ----- personal ----- */
+    /* ค่าจ้างลูกจ้างในกรณีบุคคลธรรมดา ทางเลือก ค. แบ่งตามสัดส่วนค่าตอบแทน */
+    var empWages = [0], wageTotal = 0;
+    for(i=1;i<people;i++){ var wg = profit * work[i]; empWages.push(wg); wageTotal += wg; }
+
+    function personal(ownBase, wages){
+      var ownTax = Math.max(PIT(ownBase), minTax);
+      var empTax = 0, sso = 0;
+      for(var k=1;k<wages.length;k++){
+        empTax += PIT(Math.max(0, wages[k] - empDeduct(wages[k], k) + other[k] - ded[k]));
+        if(wages[k] > 0) sso += ssoAmt;
+      }
+      var total = ownTax + empTax;
+      return {ownBase:ownBase, ownTax:ownTax, empTax:empTax, total:total, acct:acctP, sso:sso,
+              paid: total + acctP + sso,        /* จ่ายออกจากกระเป๋าทั้งปี */
+              wage:0, take: profit - total - acctP - sso};
+    }
+    /* ทางเลือก ก. หักเหมา — ค่าทำบัญชีหักซ้ำไม่ได้ เพราะอัตราเหมาคลุมค่าใช้จ่ายทุกอย่างแล้ว
+       ทางเลือก ข. และ ค. หักตามจริง — ค่าทำบัญชีเป็นรายจ่ายของกิจการ หักก่อนคำนวณภาษีได้ */
+    var peA = personal(Math.max(0, taxRevenue - taxRevenue*deemed + other[0] - ded[0]), [0]);
+    var peB = personal(Math.max(0, profit - acctP + other[0] - ded[0]), [0]);
+    var peC = personal(Math.max(0, profit - acctP - wageTotal + other[0] - ded[0]), empWages);
+    peC.wage = wageTotal;
+
+    /* ----- company -----
+       ค่าทำบัญชีและค่าสอบบัญชีเป็นรายจ่ายเพื่อหากำไรของกิจการ หักก่อนคำนวณภาษีได้
+       ไม่ได้อยู่ในรายจ่ายต้องห้ามตาม ม.65 ตรี จึงต้องลบออกจากกำไรก่อนคิดภาษีนิติบุคคล
+       ไม่ใช่ลบจากเงินที่เหลือหลังเสียภาษีแล้ว
+       fee คือค่าบัญชีของรูปแบบนั้น (บริษัทใช้ acctC / หจก. ใช้ acctL) */
+    function co(label, remun, mode, fee){
+      var np   = profit - fee;                  /* กำไรหลังหักค่าบัญชี = ฐานภาษีนิติบุคคล */
+      var cit  = CIT(np - remun, isSme);
+      var pool = np - remun - cit;              /* เงินที่เหลือจ่ายเป็นปันผล */
+      var wht2, pit = 0, k, persons = [], perOf = function(j){ return remun * work[j]; };
+      if(mode === "a"){
+        wht2 = (np - cit) * 0.1;
+        for(k=0;k<people;k++){
+          var pa = PIT(Math.max(0, other[k] - ded[k]));
+          pit += pa;
+          persons.push({remun:0, div: pool*share[k], wht: pool*share[k]*0.1, pit: pa});
+        }
+      } else if(mode === "b"){
+        wht2 = 0;
+        for(k=0;k<people;k++){
+          var grossUp = (np - remun) * share[k];   /* ปันผล + เครดิต */
+          var pb = PIT(Math.max(0, grossUp + other[k] - ded[k])) - cit*share[k];
+          pit += pb;
+          persons.push({remun:0, div: pool*share[k], wht: 0, pit: pb});
+        }
+      } else {
+        wht2 = Math.max(0, pool * 0.1);
+        for(k=0;k<people;k++){
+          var per = perOf(k);
+          var pc = PIT(Math.max(0, per - empDeduct(per, k) + other[k] - ded[k]));
+          pit += pc;
+          persons.push({remun: per, div: Math.max(0,pool)*share[k],
+                        wht: Math.max(0,pool)*share[k]*0.1, pit: pc});
+        }
+      }
+      var total = cit + wht2 + pit, sso = 0;
+      persons.forEach(function(p, idx){
+        p.sso  = p.remun > 0 ? ssoAmt * ssoFlag : 0;
+        sso   += p.sso;
+        /* ค่าบัญชีถูกหักออกจากกำไรไปก่อนแล้ว เงินที่แบ่งกันจึงไม่ต้องหักซ้ำอีก
+           เก็บยอดต่อคนไว้แสดงเฉยๆ */
+        p.acct = fee * share[idx];
+        p.take = p.remun + p.div - p.wht - p.pit - p.sso;
+      });
+      return {label:label, remun:remun, perMonth: remun/people/12, cit:cit, wht:wht2, pit:pit,
+              total:total, sso:sso, fee:fee, base:np,
+              paid: total + sso + fee,          /* จ่ายออกจากกระเป๋าทั้งปี */
+              take: np - total - sso, persons:persons};
+    }
+    function companyRows(fee){
+      var np = profit - fee;
+      return [
+        co("ก. ปันผลอย่างเดียว ยอมให้หัก 10% จบ", 0, "a", fee),
+        co("ข. ปันผลอย่างเดียว ขอเครดิตภาษีคืน (ม.47 ทวิ)", 0, "b", fee),
+        co("ค. ค่าตอบแทนกรรมการเต็มจำนวน", np, "c", fee),
+        co("ง. ค่าตอบแทน + เหลือกำไร 300,000 จ่ายปันผล", Math.max(0, np - 300000), "c", fee),
+        co("จ. ค่าตอบแทนตามที่กำหนดเอง", Math.min(custom, np), "c", fee)
+      ];
+    }
+    var best = function(list){ return list.reduce(function(a,b){ return b.take > a.take ? b : a; }, list[0]); };
+    var rows   = companyRows(acctC);
+    var lpRows = companyRows(acctL);          /* หจก. ค่าบัญชีคนละตัว ภาษีจึงไม่เท่ากัน */
+    var bestCo = best(rows);
+    var bestLp = best(lpRows);
+    var refundB = Math.max(0, -rows[1].pit/people + (rows[1].base - rows[1].cit)*0.1/people);
+
+    /* ----- LP vs Co ----- */
+    var lp = {fee:acctL, base:bestLp.base, tax:bestLp.total + bestLp.sso, take:bestLp.take, label:bestLp.label};
+    var cc = {fee:acctC, base:bestCo.base, tax:bestCo.total + bestCo.sso, take:bestCo.take, label:bestCo.label};
+
+    /* ----- VAT ----- */
+    var outputVat = vatReg ? (canRaise === 1 ? revenue * 0.07 : revenue * 7/107) : 0;
+    var vatDue = outputVat - inputVat;
+    var vatRows = [0,0.3,0.5,0.7,0.9].map(function(s){
+      var credit = cost * s * 7/107;
+      return {share:s, due: outputVat - credit, profit: taxRevenue - (cost - credit)};
+    });
+
+    /* ----- salary ceiling ----- */
+    var caps = [["0%",150000],["5%",300000],["10%",500000],["15%",750000],["20%",1000000],["25%",2000000]];
+    var salRows = caps.map(function(c){ var y = c[1] + deduct + 100000; return {label:c[0], net:c[1], year:y, month:y/12}; });
+    var bracketLabel, burden, ceilIdx;
+    if(!isSme){ bracketLabel = "20% (ไม่ใช่ SME)"; burden = "28%"; ceilIdx = 5; }
+    else if(profit <= 300000){ bracketLabel = "ยกเว้น (3 แสนแรก)"; burden = "10%"; ceilIdx = 1; }
+    else if(profit <= 3000000){ bracketLabel = "15%"; burden = "23.5%"; ceilIdx = 4; }
+    else { bracketLabel = "20%"; burden = "28%"; ceilIdx = 5; }
+
+    /* ----- WHT settlement -----
+       company side: credit against CIT only
+       personal side: credit against the individual's own tax          */
+    var whtRows = [
+      {name:"บุคคลธรรมดา หักเหมา", tax: peA.total, kind:"p"},
+      {name:"บุคคลธรรมดา หักตามจริง คนเดียว", tax: peB.total, kind:"p"},
+      {name:"บุคคลธรรมดา ตามจริง + จ้างคนที่เหลือ", tax: peC.total, kind:"p"}
+    ].concat(rows.map(function(r){ return {name:"บริษัท "+r.label.slice(0,2)+" "+r.label.slice(3), tax:r.cit, kind:"c"}; }));
+    whtRows.forEach(function(r){ r.wht = wht; r.net = r.tax - wht; });
+
+    /* ----- summary ----- */
+    /* paid = จ่ายออกจากกระเป๋าทั้งปี = ภาษีทุกชนิด + ค่าทำบัญชีและสอบบัญชี + ประกันสังคม
+       ตรวจได้เสมอว่า take + paid = กำไรก่อนจ่ายเจ้าของ */
+    var summary = [
+      {name:"บุคคลธรรมดา หักเหมา", take: peA.take, paid: peA.paid, fee: acctP, tax: peA.total, sso: peA.sso, kind:"p"},
+      {name:"บุคคลธรรมดา หักตามจริง คนเดียว", take: peB.take, paid: peB.paid, fee: acctP, tax: peB.total, sso: peB.sso, kind:"p"},
+      {name:"บุคคลธรรมดา ตามจริง + จ้างคนที่เหลือ", take: peC.take, paid: peC.paid, fee: acctP, tax: peC.total, sso: peC.sso, kind:"p"},
+      {name:"บริษัท ก. ปันผลอย่างเดียว หัก 10% จบ", take: rows[0].take, paid: rows[0].paid, fee: acctC, tax: rows[0].total, sso: rows[0].sso, kind:"c"},
+      {name:"บริษัท ข. ปันผล + ขอเครดิตคืน", take: rows[1].take, paid: rows[1].paid, fee: acctC, tax: rows[1].total, sso: rows[1].sso, kind:"c"},
+      {name:"บริษัท ค. ค่าตอบแทนเต็มจำนวน", take: rows[2].take, paid: rows[2].paid, fee: acctC, tax: rows[2].total, sso: rows[2].sso, kind:"c"},
+      {name:"บริษัท ง. ค่าตอบแทน + เหลือกำไร 300,000", take: rows[3].take, paid: rows[3].paid, fee: acctC, tax: rows[3].total, sso: rows[3].sso, kind:"c"},
+      {name:"บริษัท จ. ค่าตอบแทนกำหนดเอง", take: rows[4].take, paid: rows[4].paid, fee: acctC, tax: rows[4].total, sso: rows[4].sso, kind:"c"},
+      {name:"หจก. ใช้ทางเลือกที่ดีที่สุด", take: lp.take, paid: bestLp.paid, fee: acctL, tax: bestLp.total, sso: bestLp.sso, kind:"c"}
+    ];
+
+    return {share:share, shareSum:shareSum, rawShare:rawShare, work:work, workSum:workSum, ded:ded,
+            revenue:revenue, cost:cost, people:people, profit:profit, taxRevenue:taxRevenue,
+            inputVat:inputVat, isSme:isSme, vatReg:vatReg, canRaise:canRaise, wht:wht,
+            whtShare:whtShare, whtRate:whtRate,
+            peA:peA, peB:peB, peC:peC, coRows:rows, bestCo:bestCo, refundB:refundB,
+            lp:lp, cc:cc, outputVat:outputVat, vatDue:vatDue, vatRows:vatRows, whtRows:whtRows,
+            salRows:salRows, bracketLabel:bracketLabel, burden:burden, ceilIdx:ceilIdx,
+            summary:summary};
+  }
+
+  /* ---------- rendering ---------- */
+  function tr(cells, cls){
+    return "<tr" + (cls ? ' class="'+cls+'"' : "") + ">" +
+      cells.map(function(c,i){ return "<td"+(i===0?"":' class="v"')+">"+c+"</td>"; }).join("") + "</tr>";
+  }
+
+  function recalc(){
+    if(app.hidden) return;
+    var m = model();
+
+    /* show only the rows for the people who exist */
+    for(var i=1;i<=5;i++){
+      var row = document.getElementById("prow"+i);
+      if(row) row.hidden = (i > m.people);
+    }
+    /* VAT-dependent fields */
+    document.getElementById("wrapInv").style.display  = m.vatReg ? "" : "none";
+    document.getElementById("wrapRaise").style.display = m.vatReg ? "" : "none";
+
+    var sorted = m.summary.slice().sort(function(a,b){ return b.take - a.take; });
+    var best = sorted[0], worst = sorted[sorted.length-1];
+    var lo = Math.min(0, worst.take), hi = Math.max(1, best.take), span = (hi - lo) || 1;
+
+    document.getElementById("bestName").textContent = best.name;
+    document.getElementById("bestAmt").textContent  = money(best.take) + " บาท";
+    var bestPeople = Math.max.apply(null, m.summary.filter(function(s){return s.kind==="p";}).map(function(s){return s.take;}));
+    var bestJur    = Math.max.apply(null, m.summary.filter(function(s){return s.kind==="c";}).map(function(s){return s.take;}));
+    var gap = bestJur - bestPeople;
+    document.getElementById("bestNote").textContent =
+      gap > 0 ? "จดนิติบุคคลได้มากกว่าบุคคลธรรมดาที่ดีที่สุด " + money(gap) + " บาทต่อปี"
+              : "บุคคลธรรมดายังได้มากกว่านิติบุคคลที่ดีที่สุด " + money(-gap) + " บาทต่อปี";
+
+    document.getElementById("kProfit").textContent = money(m.profit);
+    document.getElementById("kProfitD").textContent =
+      "รายได้ทางภาษี " + money(m.taxRevenue) + " − ต้นทุนสุทธิ " + money(m.cost - m.inputVat);
+    var kGap = document.getElementById("kGap");
+    kGap.textContent = signed(gap);
+    kGap.className = "v num " + (gap > 0 ? "pos" : "neg");
+    document.getElementById("kGapD").textContent = gap > 0 ? "นิติบุคคลได้มากกว่า" : "บุคคลธรรมดาได้มากกว่า";
+    document.getElementById("kSpread").textContent = money(best.take - worst.take);
+    document.getElementById("kVat").textContent = m.vatReg ? money(m.vatDue) : "—";
+    document.getElementById("kVatD").textContent = m.vatReg ? "เท่ากันทุกทางเลือก" : "ยังไม่จด VAT";
+
+    document.getElementById("rankBody").innerHTML = sorted.map(function(s, i){
+      var w = Math.max(0, (s.take - lo) / span * 100);
+      return "<tr"+(i===0?' class="best"':"")+">"+
+        "<td>"+s.name+"</td>"+
+        '<td class="v">'+money(s.tax + s.sso)+"</td>"+
+        '<td class="v">'+money(s.fee)+"</td>"+
+        '<td class="v" style="font-weight:600">'+money(s.paid)+"</td>"+
+        '<td class="v">'+money(s.take)+"</td>"+
+        '<td class="bar-cell"><span class="bar"><i style="width:'+w.toFixed(1)+'%"></i></span></td>'+
+        '<td class="v"><span class="rank">'+(i+1)+"</span></td></tr>";
+    }).join("");
+
+    /* เทียบแบบที่คนคิดจริง: ภาษีถูกลง แต่ค่าบัญชีแพงขึ้น สุดท้ายจ่ายรวมเท่าไหร่ */
+    var bp = m.summary.filter(function(s){return s.kind==="p";}).reduce(function(a,b){ return b.paid < a.paid ? b : a; });
+    var bc = m.summary.filter(function(s){return s.kind==="c";}).reduce(function(a,b){ return b.paid < a.paid ? b : a; });
+    var dPaid = bc.paid - bp.paid;
+    document.getElementById("paidNote").className = "flag " + (dPaid > 0 ? "warn" : "ok");
+    document.getElementById("paidNote").innerHTML =
+      "<b>จ่ายรวมทั้งปี เทียบกันตรงๆ</b><br>" +
+      "อยู่บุคคลธรรมดา ทางที่ดีที่สุดคือ " + bp.name + " — ภาษี " + money(bp.tax + bp.sso) +
+      " + ค่าทำบัญชี " + money(bp.fee) + " = <b>จ่ายรวม " + money(bp.paid) + " บาท</b><br>" +
+      "จดนิติบุคคล ทางที่ดีที่สุดคือ " + bc.name + " — ภาษี " + money(bc.tax + bc.sso) +
+      " + ค่าทำบัญชีและสอบบัญชี " + money(bc.fee) + " = <b>จ่ายรวม " + money(bc.paid) + " บาท</b><br>" +
+      (Math.abs(dPaid) < 1
+        ? "สองทางจ่ายรวมเท่ากันพอดี ให้ตัดสินด้วยเรื่องอื่น เช่น ความรับผิดเมื่อมีหนี้ และความน่าเชื่อถือกับคู่ค้า"
+        : dPaid > 0
+          ? "→ <b>จดแล้วจ่ายรวมแพงกว่า " + money(dPaid) + " บาทต่อปี</b> ภาษีถูกลงจริง แต่ค่าทำบัญชีและสอบบัญชีกินส่วนต่างหมด"
+          : "→ <b>จดแล้วจ่ายรวมถูกกว่า " + money(-dPaid) + " บาทต่อปี</b> รวมค่าทำบัญชีและสอบบัญชีแล้ว");
+
+    document.getElementById("coBody").innerHTML = m.coRows.map(function(r){
+      return tr([r.label, money(r.remun), money(r.perMonth), money(r.cit), money(r.wht),
+                 money(r.pit), money(r.total), money(r.sso), money(r.fee), money(r.paid), money(r.take)],
+                r === m.bestCo ? "best" : "");
+    }).join("");
+    document.getElementById("creditNote").textContent =
+      "ทางเลือก ข. ผู้ถือหุ้นแต่ละคนจะได้เงินคืนจากเครดิตภาษีเงินปันผลประมาณ " +
+      money(m.refundB) + " บาทต่อคนต่อปี (ภาษีบุคคลติดลบ = ได้คืน)";
+
+    /* per-person breakdown of the best company option */
+    document.getElementById("ppTag").textContent = "ทางเลือก " + m.bestCo.label.slice(0,2).trim() + " ซึ่งเหลือเงินมากที่สุด";
+    document.getElementById("ppBody").innerHTML = m.bestCo.persons.map(function(p, i){
+      return "<tr" + (i===0?'':'') + "><td>คนที่ " + (i+1) + "</td>" +
+        '<td class="v">' + (m.share[i]*100).toFixed(1) + "%</td>" +
+        '<td class="v">' + (m.work[i]*100).toFixed(1) + "%</td>" +
+        '<td class="v">' + money(p.remun) + "</td>" +
+        '<td class="v">' + money(p.div) + "</td>" +
+        '<td class="v">' + money(p.pit) + "</td>" +
+        '<td class="v" style="font-weight:600">' + money(p.take) + "</td></tr>";
+    }).join("");
+
+    var P = [["กำไรก่อนจ่ายเจ้าของ","profitRow"],["เงินได้สุทธิของเจ้าของ","ownBase"],["ภาษีเจ้าของที่ต้องเสีย","ownTax"],
+             ["ค่าจ้างลูกจ้างรวม","wage"],["ภาษีลูกจ้างรวม","empTax"],["รวมภาษีทั้งหมด","total"],
+             ["ค่าทำบัญชี","acct"],["ประกันสังคมลูกจ้าง","sso"],["จ่ายรวมทั้งปี","paid"],["เงินเหลือถึงมือ","take"]];
+    var cols = [m.peA, m.peB, m.peC];
+    document.getElementById("peBody").innerHTML = P.map(function(row){
+      var k = row[1];
+      return tr([row[0]].concat(cols.map(function(c){ return money(k === "profitRow" ? m.profit : c[k]); })),
+                k === "take" ? "best" : "");
+    }).join("");
+    document.getElementById("peTag").textContent = m.vatReg ? "จด VAT แล้ว" : "ยังไม่จด VAT";
+    document.getElementById("bookNote").textContent = m.vatReg
+      ? "จด VAT แล้ว ต้องทำรายงานภาษีซื้อและภาษีขายตาม ม.87 ประกาศอธิบดีฯ ฉบับที่ 161 ไม่ใช้กับผู้ประกอบการจดทะเบียน VAT"
+      : "ยังไม่จด VAT ถ้าหักค่าใช้จ่ายตามจริง ต้องจัดทำรายงานเงินสดรับ-จ่ายตามประกาศอธิบดีฯ ฉบับที่ 161 และเก็บเอกสารประกอบทุกรายการ";
+
+    /* WHT */
+    var whtBox = document.getElementById("whtBox");
+    document.getElementById("whtTag").textContent = m.wht > 0
+      ? "ถูกหักไว้ " + money(m.wht) + " บาท/ปี" : "ยังไม่ได้กรอก";
+    if(m.wht <= 0){
+      whtBox.innerHTML = '<div class="offnote">ยังไม่ได้กรอกภาษีถูกหัก ณ ที่จ่าย เปิดกลุ่ม “ภาษีถูกหัก ณ ที่จ่าย” ในช่องกรอกด้านซ้ายแล้วใส่สัดส่วนรายได้ที่ถูกหักและอัตราที่ถูกหัก ระบบจะคำนวณให้ว่าแต่ละทางเลือกต้องจ่ายภาษีเพิ่มหรือขอคืนเท่าไหร่</div>';
+    } else {
+      whtBox.innerHTML =
+        '<div class="scroll"><table class="data"><thead><tr><th>ทางเลือก</th><th>ภาษีที่เครดิตได้</th><th>ถูกหักไว้แล้ว</th><th>ผล</th></tr></thead><tbody>' +
+        m.whtRows.map(function(r){
+          var txt;
+          if(r.net > 0) txt = "จ่ายเพิ่ม " + money(r.net);
+          else if(r.net < 0) txt = "ขอคืน " + money(-r.net);
+          else txt = "พอดี";
+          return "<tr><td>"+r.name+"</td>"+
+                 '<td class="v">'+money(r.tax)+"</td>"+
+                 '<td class="v">'+money(r.wht)+"</td>"+
+                 '<td class="v" style="font-weight:600">'+txt+"</td></tr>";
+        }).join("") + "</tbody></table></div>" +
+        '<ul class="notes">' +
+        '<li>ฝั่งบริษัท ภาษีที่ถูกหักเป็นของบริษัท เครดิตได้กับภาษีเงินได้นิติบุคคลเท่านั้น นำไปหักภาษีเงินเดือนกรรมการไม่ได้</li>' +
+        '<li>ฝั่งบุคคลธรรมดา เครดิตกับภาษีเงินได้บุคคลธรรมดาของเจ้าของได้โดยตรง</li>' +
+        '<li>ยอดขอคืนก้อนใหญ่มักตามมาด้วยการถูกขอเอกสารเพิ่ม และเงินจะจมอยู่กับกรมสรรพากรข้ามปี ควรนำมาคิดเป็นต้นทุนกระแสเงินสดด้วย</li>' +
+        '<li>ต้องเก็บหนังสือรับรองการหักภาษี ณ ที่จ่ายตาม ม.50 ทวิ ไว้ทุกใบ ไม่มีใบรับรองคือเครดิตไม่ได้</li>' +
+        '</ul>';
+    }
+
+    /* salary ceiling */
+    document.getElementById("sBracket").textContent = m.bracketLabel;
+    document.getElementById("sBurden").textContent  = m.burden;
+    document.getElementById("sCeil").textContent    = money(m.salRows[m.ceilIdx].year) + " /ปี";
+    document.getElementById("sCeilM").textContent   = "ประมาณ " + money(m.salRows[m.ceilIdx].month) + " บาทต่อเดือน";
+    document.getElementById("salBody").innerHTML = m.salRows.map(function(r, i){
+      return tr([r.label, money(r.net), money(r.year), money(r.month)], i === m.ceilIdx ? "best" : "");
+    }).join("");
+
+    /* VAT */
+    var vatBox = document.getElementById("vatBox");
+    if(!m.vatReg){
+      vatBox.innerHTML = '<div class="offnote">กิจการยังไม่ได้จดทะเบียน VAT จึงไม่มีภาษีขายให้นำส่ง และไม่สามารถนำภาษีซื้อมาเครดิตได้ ภาษีซื้อที่จ่ายไปกลายเป็นต้นทุนเต็มจำนวน<br><br>เมื่อรายได้เกิน 1.8 ล้านบาทต่อปีเมื่อใด ต้องยื่นคำขอจดทะเบียนภายใน 30 วันนับแต่วันที่รายรับถึงเกณฑ์ ตาม ม.85/1 แล้วกลับมาเปลี่ยนสวิตช์เป็น “จดแล้ว” เพื่อดูผลเปรียบเทียบ</div>';
+    } else {
+      vatBox.innerHTML =
+        '<div class="scroll"><table class="data"><thead><tr><th>ใบกำกับภาษีซื้อที่มี</th><th>VAT ที่ต้องนำส่ง</th><th>กำไรก่อนจ่ายเจ้าของ</th></tr></thead><tbody>' +
+        tr(["ภาษีขาย", money(m.outputVat), ""]) +
+        tr(["ภาษีซื้อที่เครดิตได้", money(m.inputVat), ""]) +
+        tr(["VAT ที่ต้องนำส่งต่อปี", money(m.vatDue), ""], "best") +
+        m.vatRows.map(function(r){
+          return tr(["มีใบกำกับ " + Math.round(r.share*100) + "% ของต้นทุน", money(r.due), money(r.profit)]);
+        }).join("") +
+        "</tbody></table></div>" +
+        '<ul class="notes">' +
+        '<li>ทุก 10% ของต้นทุนที่ได้ใบกำกับเต็มรูปเพิ่ม กำไรเพิ่มขึ้นเท่ากับภาษีซื้อที่ได้คืน</li>' +
+        '<li>หากขึ้นราคาไม่ได้ รายได้ที่กิจการเก็บได้จริงจะลดลงเหลือ 100/107 ของยอดขาย</li>' +
+        '<li>ผลของ VAT เท่ากันทุกทางเลือก ไม่ว่าจะเป็นบุคคลธรรมดาหรือนิติบุคคล จึงไม่นำมารวมในตารางเปรียบเทียบ</li>' +
+        '</ul>';
+    }
+
+    /* LP vs Co */
+    document.getElementById("lpBody").innerHTML =
+      tr(["กำไรก่อนจ่ายเจ้าของ", money(m.profit), money(m.profit)]) +
+      tr(["ค่าทำบัญชีและสอบบัญชี (หักเป็นรายจ่ายได้)", money(m.lp.fee), money(m.cc.fee)]) +
+      tr(["กำไรที่เสียภาษี", money(m.lp.base), money(m.cc.base)]) +
+      tr(["ภาษีรวม + ประกันสังคม", money(m.lp.tax), money(m.cc.tax)]) +
+      tr(["จ่ายรวมทั้งปี", money(m.lp.fee + m.lp.tax), money(m.cc.fee + m.cc.tax)]) +
+      tr(["เงินเหลือถึงมือ", money(m.lp.take), money(m.cc.take)], "best") +
+      tr(["วิธีดึงเงินออกที่ถูกที่สุด", m.lp.label, m.cc.label]) +
+      tr(["ความรับผิดเมื่อกิจการมีหนี้", "หุ้นส่วนผู้จัดการรับผิดไม่จำกัด", "ผู้ถือหุ้นรับผิดไม่เกินทุน"]) +
+      tr(["หจก. ประหยัดกว่าต่อปี", money(m.lp.take - m.cc.take), ""]);
+
+    /* flags */
+    var flags = [];
+    if(m.revenue > 1800000 && !m.vatReg){
+      flags.push('<div class="flag bad"><b>ต้องจด VAT แล้ว</b> รายได้เกิน 1.8 ล้านบาท กฎหมายบังคับให้ยื่นคำขอภายใน 30 วันนับแต่วันที่รายรับถึงเกณฑ์ ตาม ม.85/1 การเลือก “ยังไม่จด” ที่รายได้ระดับนี้ไม่ใช่ทางเลือกที่ทำได้</div>');
+    } else if(m.revenue > 1800000){
+      flags.push('<div class="flag ok"><b>อยู่ในระบบ VAT ถูกต้อง</b> รายได้เกิน 1.8 ล้านบาทและจดทะเบียนแล้ว</div>');
+    } else {
+      flags.push('<div class="flag ok"><b>ยังไม่ถึงเกณฑ์ VAT</b> รายได้ยังไม่เกิน 1.8 ล้านบาทต่อปี จะจดโดยสมัครใจก็ได้ถ้าลูกค้าส่วนใหญ่ต้องการใบกำกับภาษี</div>');
+    }
+    if(m.isSme && m.revenue > 30000000){
+      flags.push('<div class="flag warn"><b>รายได้เกิน 30 ล้าน</b> ไม่เข้าเกณฑ์ SME แล้ว ให้เปลี่ยนสวิตช์เป็น “ไม่เข้าเกณฑ์” ในกลุ่มขั้นสูง เพื่อให้คิดภาษี 20% ทุกช่วง</div>');
+    }
+    if(!m.isSme){
+      flags.push('<div class="flag info"><b>ไม่ใช่ SME</b> เสียภาษีนิติบุคคล 20% ตั้งแต่บาทแรก ไม่มียกเว้นกำไร 300,000 แรก ทางเลือก ง. จึงไม่คุ้มอีกต่อไป</div>');
+    }
+    if(m.shareSum <= 0){
+      flags.push('<div class="flag info"><b>ยังไม่ได้กรอกสัดส่วนหุ้น</b> ระบบถือว่าทุกคนถือเท่ากันคนละ ' + (100/m.people).toFixed(1) + '% ถ้าไม่เท่ากันให้เปิดกลุ่ม “เงินได้อื่นของแต่ละคน” แล้วกรอกสัดส่วนจริง เพราะมีผลกับทางเลือก ข.</div>');
+    } else if(Math.abs(m.shareSum - 100) > 0.5){
+      flags.push('<div class="flag warn"><b>สัดส่วนหุ้นรวมได้ ' + m.shareSum.toFixed(1) + '%</b> ไม่ใช่ 100% ระบบปรับให้เป็นสัดส่วนตามที่กรอกโดยอัตโนมัติ แต่ควรแก้ให้รวมเป็น 100 เพื่อไม่ให้สับสน</div>');
+    }
+    var rawPeople = Math.round(num("people"));
+    if(rawPeople < 1 || rawPeople > 5){
+      flags.push('<div class="flag warn"><b>จำนวนคนต้องอยู่ระหว่าง 1 ถึง 5</b> ระบบกำลังคำนวณด้วย ' + m.people + ' คน ถ้าทีมมีมากกว่า 5 คน โครงสร้างจะซับซ้อนเกินกว่าที่ไฟล์นี้ครอบคลุม ควรปรึกษาผู้ทำบัญชี</div>');
+    }
+    if(m.profit <= 0){
+      flags.push('<div class="flag warn"><b>กำไรติดลบหรือเป็นศูนย์</b> ผลลัพธ์ด้านขวาจะไม่มีความหมาย ตรวจตัวเลขรายได้และต้นทุนอีกครั้ง</div>');
+    }
+    if(m.wht > 0){
+      flags.push('<div class="flag info"><b>ถูกหัก ณ ที่จ่าย ' + money(m.wht) + ' บาท/ปี</b> ไม่กระทบตารางเปรียบเทียบ เพราะเครดิตคืนได้ ดูผลจ่ายเพิ่มหรือขอคืนที่ตารางด้านขวา</div>');
+    }
+    if(m.people > 1){
+      flags.push('<div class="flag info"><b>คนที่รับค่าตอบแทนต้องทำงานจริง</b> ส่วนที่จ่ายเกินสมควรเป็นรายจ่ายต้องห้ามตาม ม.65 ตรี (8)</div>');
+    }
+    document.getElementById("flags").innerHTML = flags.join("");
+  }
+
+
+  /* ================= เครื่องคำนวณค่าลดหย่อน ปีภาษี 2569 ================= */
+  var DED_SECTIONS = [
+    {t:"ลดหย่อนพื้นฐาน", items:[
+      {id:"d_self",   lab:"ส่วนตัว", fixed:60000, note:"ได้อัตโนมัติทุกคน"},
+      {id:"d_spouse", lab:"คู่สมรสที่ไม่มีเงินได้", kind:"check", unit:60000},
+      {id:"d_child1", lab:"บุตร คนละ 30,000", kind:"count", unit:30000},
+      {id:"d_child2", lab:"บุตรตั้งแต่คนที่ 2 ที่เกิดตั้งแต่ปี 2561 คนละ 60,000", kind:"count", unit:60000,
+        note:"นับเฉพาะคนที่เข้าเงื่อนไขทั้งลำดับและปีเกิด ห้ามนับซ้ำกับช่องบน"},
+      {id:"d_parent", lab:"บิดามารดา คนละ 30,000", kind:"count", unit:30000, maxCount:4,
+        note:"อายุตั้งแต่ 60 ปี และมีเงินได้ไม่เกิน 30,000 บาท สูงสุด 4 คน"},
+      {id:"d_disab",  lab:"อุปการะผู้พิการหรือทุพพลภาพ คนละ 60,000", kind:"count", unit:60000},
+      {id:"d_preg",   lab:"ค่าฝากครรภ์และคลอดบุตร", cap:60000, note:"ไม่เกินครรภ์ละ 60,000 หลายครรภ์ในปีเดียวให้รวมยอดมาเอง"}
+    ]},
+    {t:"ประกัน", items:[
+      {id:"d_sso",    lab:"ประกันสังคม", cap:10500},
+      {id:"d_life",   lab:"ประกันชีวิต", cap:100000, note:"รวมกับประกันสุขภาพตัวเองไม่เกิน 100,000"},
+      {id:"d_health", lab:"ประกันสุขภาพตัวเอง", cap:25000, note:"ไม่เกิน 25,000 และนับรวมอยู่ในวงเงิน 100,000 ของประกันชีวิต"},
+      {id:"d_phealth",lab:"ประกันสุขภาพบิดามารดา", cap:15000, note:"ของผู้มีเงินได้และคู่สมรส บิดามารดามีเงินได้ไม่เกิน 30,000"},
+      {id:"d_slife",  lab:"ประกันชีวิตคู่สมรสที่ไม่มีเงินได้", cap:10000}
+    ]},
+    {t:"กลุ่มเกษียณ — รวมกันไม่เกิน 500,000", items:[
+      {id:"d_annu",   lab:"ประกันชีวิตแบบบำนาญ", cap:200000, pct:0.15},
+      {id:"d_gpf",    lab:"กบข.", cap:500000},
+      {id:"d_pvd",    lab:"กองทุนสำรองเลี้ยงชีพ (PVD)", cap:500000, pct:0.15},
+      {id:"d_teach",  lab:"กองทุนสงเคราะห์ครูโรงเรียนเอกชน", cap:500000},
+      {id:"d_rmf",    lab:"RMF", cap:500000, pct:0.30},
+      {id:"d_nsf",    lab:"กอช.", cap:30000}
+    ]},
+    {t:"กองทุนไทยเพื่อความยั่งยืน", items:[
+      {id:"d_tesg",   lab:"TESG + TESGX เงินลงทุนใหม่", cap:300000, pct:0.30},
+      {id:"d_tesgx",  lab:"TESGX ที่ย้ายจาก LTF เมื่อปี 2568", cap:50000,
+        note:"เฉพาะส่วนมูลค่าที่เกิน 300,000 ลดหย่อนได้ปีละไม่เกิน 50,000 ในปี 2569–2572"}
+    ]},
+    {t:"บ้าน เงินบริจาค และมาตรการกระตุ้นเศรษฐกิจ", items:[
+      {id:"d_home",   lab:"ดอกเบี้ยเงินกู้ยืมเพื่อที่อยู่อาศัย", cap:100000},
+      {id:"d_se",     lab:"ลงทุนวิสาหกิจเพื่อสังคม", cap:100000},
+      {id:"d_art",    lab:"ค่าซื้องานศิลปะ", cap:100000},
+      {id:"d_solar",  lab:"ค่าติดตั้ง Solar rooftop", cap:200000},
+      {id:"d_don2",   lab:"บริจาคสถานพยาบาลรัฐ การศึกษา การกีฬา", note:"ระบบคูณ 2 ให้ก่อน แล้วค่อยตัดเพดานรวม 10%"},
+      {id:"d_don1",   lab:"บริจาคทั่วไป", note:"ต้องเป็น e-donation เท่านั้น"},
+      {id:"d_party",  lab:"บริจาคพรรคการเมือง", cap:10000}
+    ]}
+  ];
+
+  (function buildDed(){
+    var html = "";
+    DED_SECTIONS.forEach(function(sec){
+      html += '<div class="dsec"><h3>' + sec.t + "</h3>";
+      sec.items.forEach(function(it){
+        var input;
+        if(it.fixed !== undefined){
+          input = '<div class="fixed">' + f0.format(it.fixed) + "</div>";
+        } else if(it.kind === "check"){
+          input = '<div class="seg" style="max-width:150px"><button type="button" class="dchk" data-id="' + it.id + '" aria-pressed="false">มี / ไม่มี</button></div>';
+        } else if(it.kind === "count"){
+          input = '<span class="inp"><input id="' + it.id + '" type="number" min="0" step="1" value="0"><span class="unit">คน</span></span>';
+        } else {
+          input = '<span class="inp"><input id="' + it.id + '" type="number" min="0" step="1000" value="0"><span class="unit">บาท</span></span>';
+        }
+        html += '<div class="drow"><div class="lab">' + it.lab +
+          (it.note ? "<small>" + it.note + "</small>" : "") + "</div>" +
+          input + '<div class="res" id="r_' + it.id + '">—</div></div>';
+      });
+      html += "</div>";
+    });
+    document.getElementById("dedForm").innerHTML = html;
+  })();
+
+  var dedCheck = {};
+  document.getElementById("dedForm").addEventListener("click", function(e){
+    var b = e.target.closest(".dchk"); if(!b) return;
+    var on = b.getAttribute("aria-pressed") === "true";
+    b.setAttribute("aria-pressed", on ? "false" : "true");
+    b.textContent = on ? "มี / ไม่มี" : "มี";
+    dedCheck[b.getAttribute("data-id")] = !on;
+    calcDed();
+  });
+  /* กล่องลดหย่อนก็รวบรอบเดียวต่อเฟรมเหมือนกัน */
+  var _rafDed = 0;
+  var _rafD = window.requestAnimationFrame
+    ? window.requestAnimationFrame.bind(window)
+    : function(f){ return setTimeout(f, 16); };
+  function calcDedSoon(){
+    if(_rafDed) return;
+    _rafDed = _rafD(function(){ _rafDed = 0; calcDed(); });
+  }
+  document.getElementById("dedForm").addEventListener("input", calcDedSoon);
+  document.getElementById("dIncome").addEventListener("input", calcDedSoon);
+  document.getElementById("dExpense").addEventListener("input", calcDedSoon);
+
+  var dedPerson = 1;
+  (function(){
+    var box = document.getElementById("dPerson");
+    box.addEventListener("click", function(e){
+      var b = e.target.closest("button"); if(!b) return;
+      Array.prototype.forEach.call(box.querySelectorAll("button"), function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      dedPerson = parseInt(b.getAttribute("data-v"), 10);
+      document.getElementById("dWho").textContent = dedPerson;
+      document.getElementById("dWho2").textContent = dedPerson;
+    });
+  })();
+
+  var dedTotal = 60000;
+  function calcDed(){
+    var income  = Math.max(0, num("dIncome"));
+    var expense = Math.max(0, num("dExpense"));
+    function v(id){ return Math.max(0, num(id)); }
+    function show(id, val, cut){
+      var el = document.getElementById("r_" + id);
+      if(el){ el.textContent = f0.format(Math.round(val)); el.className = "res" + (cut ? " cut" : ""); }
+    }
+    var notes = [];
+
+    /* พื้นฐาน */
+    var base = 60000;
+    show("d_self", 60000, false);
+    var spouse = dedCheck["d_spouse"] ? 60000 : 0;
+    var child1 = v("d_child1") * 30000, child2 = v("d_child2") * 60000;
+    var nPar = Math.min(4, v("d_parent")), parent = nPar * 30000;
+    if(v("d_parent") > 4) notes.push("บิดามารดานับได้สูงสุด 4 คน ส่วนที่เกินถูกตัดออก");
+    var disab = v("d_disab") * 60000;
+    var preg = Math.min(v("d_preg"), 60000);
+    show("d_child1", child1, false); show("d_child2", child2, false);
+    show("d_parent", parent, v("d_parent") > 4); show("d_disab", disab, false);
+    show("d_preg", preg, v("d_preg") > 60000);
+    if(v("d_preg") > 60000) notes.push("ค่าฝากครรภ์และคลอดบุตรถูกตัดเหลือ 60,000 ต่อครรภ์");
+
+    /* ประกัน */
+    var sso = Math.min(v("d_sso"), 10500);
+    if(v("d_sso") > 10500) notes.push("ประกันสังคมถูกตัดเหลือเพดาน 10,500");
+    var health = Math.min(v("d_health"), 25000);
+    var lifeGroup = Math.min(v("d_life") + health, 100000);
+    var lifeCut = (v("d_life") + health) > 100000 || v("d_health") > 25000;
+    if(v("d_health") > 25000) notes.push("ประกันสุขภาพตัวเองถูกตัดเหลือ 25,000");
+    if((v("d_life") + health) > 100000) notes.push("ประกันชีวิตรวมประกันสุขภาพตัวเองถูกตัดเหลือ 100,000");
+    var phealth = Math.min(v("d_phealth"), 15000);
+    var slife = Math.min(v("d_slife"), 10000);
+    show("d_sso", sso, v("d_sso") > 10500);
+    show("d_life", lifeGroup, lifeCut); show("d_health", health, v("d_health") > 25000);
+    show("d_phealth", phealth, v("d_phealth") > 15000); show("d_slife", slife, v("d_slife") > 10000);
+
+    /* กลุ่มเกษียณ รวมไม่เกิน 500,000 */
+    function retire(id, cap, pct){
+      var raw = v(id), lim = cap;
+      if(pct) lim = Math.min(lim, income * pct);
+      return {raw:raw, out:Math.min(raw, lim), lim:lim};
+    }
+    var rItems = [["d_annu",200000,0.15,"ประกันชีวิตแบบบำนาญ"],["d_gpf",500000,0,"กบข."],
+                  ["d_pvd",500000,0.15,"กองทุนสำรองเลี้ยงชีพ"],["d_teach",500000,0,"กองทุนสงเคราะห์ครูเอกชน"],
+                  ["d_rmf",500000,0.30,"RMF"],["d_nsf",30000,0,"กอช."]];
+    var rSum = 0, rEach = [];
+    rItems.forEach(function(a){
+      var r = retire(a[0], a[1], a[2]);
+      rEach.push(r); rSum += r.out;
+    });
+    var rScale = rSum > 500000 ? 500000 / rSum : 1;
+    rItems.forEach(function(a, i){
+      var r = rEach[i], fin = r.out * rScale;
+      show(a[0], fin, r.raw > r.out || rScale < 1);
+      if(r.raw > r.out) notes.push(a[3] + " เกินเพดานของตัวเอง ถูกตัดเหลือ " + f0.format(Math.round(r.out)));
+    });
+    var retireTotal = rSum * rScale;
+    if(rScale < 1) notes.push("กลุ่มเกษียณรวมกันได้ " + f0.format(Math.round(rSum)) + " เกินเพดานรวม 500,000 ระบบตัดเหลือ 500,000 แล้วเฉลี่ยลงแต่ละรายการตามสัดส่วน");
+
+    /* ThaiESG */
+    var tesgLim = Math.min(300000, income * 0.30);
+    var tesg = Math.min(v("d_tesg"), tesgLim);
+    if(v("d_tesg") > tesgLim) notes.push("TESG + TESGX เงินลงทุนใหม่ ถูกตัดเหลือ " + f0.format(Math.round(tesgLim)) + " (30% ของรายได้ และไม่เกิน 300,000)");
+    var tesgx = Math.min(v("d_tesgx"), 50000);
+    show("d_tesg", tesg, v("d_tesg") > tesgLim); show("d_tesgx", tesgx, v("d_tesgx") > 50000);
+
+    /* บ้าน + มาตรการ */
+    var home = Math.min(v("d_home"), 100000), se = Math.min(v("d_se"), 100000);
+    var art = Math.min(v("d_art"), 100000), solar = Math.min(v("d_solar"), 200000);
+    show("d_home", home, v("d_home") > 100000); show("d_se", se, v("d_se") > 100000);
+    show("d_art", art, v("d_art") > 100000); show("d_solar", solar, v("d_solar") > 200000);
+
+    /* เงินบริจาค — คูณ 2 ก่อน แล้วตัดเพดาน 10% ของรายได้หลังหักค่าใช้จ่ายและลดหย่อนอื่น */
+    var party = Math.min(v("d_party"), 10000);
+    show("d_party", party, v("d_party") > 10000);
+    var nonDon = base + spouse + child1 + child2 + parent + disab + preg +
+                 sso + lifeGroup + phealth + slife + retireTotal + tesg + tesgx +
+                 home + se + art + solar;
+    var donBase = Math.max(0, income - expense - nonDon);
+    var donCap = donBase * 0.10;
+    var donRaw = v("d_don2") * 2 + v("d_don1");
+    var don = Math.min(donRaw, donCap);
+    var d2 = Math.min(v("d_don2") * 2, don);
+    show("d_don2", d2, donRaw > donCap);
+    show("d_don1", Math.max(0, don - d2), donRaw > donCap);
+    if(donRaw > donCap) notes.push("เงินบริจาคถูกตัดเหลือ " + f0.format(Math.round(donCap)) +
+      " เพราะเกิน 10% ของเงินได้หลังหักค่าใช้จ่ายและค่าลดหย่อนอื่น ซึ่งคำนวณได้ " + f0.format(Math.round(donBase)));
+
+    dedTotal = nonDon + don + party;
+    document.getElementById("dTotal").textContent = f0.format(Math.round(dedTotal));
+    document.getElementById("dCapNotes").innerHTML =
+      notes.filter(Boolean).map(function(n){ return '<div class="capnote">' + n + "</div>"; }).join("");
+  }
+  document.getElementById("dApply").addEventListener("click", function(){
+    document.getElementById("ded" + dedPerson).value = Math.round(dedTotal);
+    var adv = document.getElementById("advOther"); if(adv) adv.open = true;
+    recalc();
+  });
+
+  calcDed();
+
+  try{ if(localStorage.getItem(STORE) === "1"){ unlock(false); } }catch(e){}
+})();
+</script>
+
+
+<!-- ===== ส่วนเสริมการใช้งาน: เก็บค่า / คัดลอก / พิมพ์ / ล้างค่า / วางตัวเลขมีคอมมา ===== -->
+<style>
+@media print{
+  /* พิมพ์ออกมาให้อ่านรู้เรื่อง เอาของที่ไม่ต้องใช้บนกระดาษออก */
+  @page{ size:A4 portrait; margin:12mm; }
+  html,body{background:#fff !important;color:#000 !important;font-size:11pt}
+  #gate,#toolbarPanel,.bar-cell,.seg,.linkbtn{display:none !important}
+  .cols{display:block !important}
+  .panel{break-inside:avoid;page-break-inside:avoid;border:1px solid #bbb !important;
+         box-shadow:none !important;margin:0 0 10px !important;background:#fff !important}
+  .panel-hd{background:#f2f2f2 !important;color:#000 !important}
+  table{width:100% !important;border-collapse:collapse;font-size:9.5pt}
+  table th,table td{border:1px solid #ccc !important;padding:4px 6px !important;
+                    background:#fff !important;color:#000 !important}
+  tr.best td{background:#eef7f1 !important;font-weight:700}
+  .flag{border:1px solid #999 !important;background:#fafafa !important;color:#000 !important}
+  details{display:none !important}            /* ส่วนกรอกข้อมูลไม่ต้องพิมพ์ */
+  form#form{display:none !important}
+  #printHead{display:block !important}
+}
+#printHead{display:none}
+</style>
+<div id="printHead">
+  <h1 style="margin:0 0 4px;font-size:15pt">สรุปเปรียบเทียบ บุคคลธรรมดา กับ นิติบุคคล ปีภาษี 2569</h1>
+  <p style="margin:0 0 10px;font-size:10pt" id="printMeta"></p>
+</div>
+<script>
+(function(){
+  var KEY = 'pyj-calc-data-v1';
+  var form = document.getElementById('form');
+  if(!form) return;
+
+  /* หัวกระดาษต้องอยู่บนสุดของหน้า ไม่งั้นตอนพิมพ์จะไปโผล่หน้าสุดท้าย */
+  (function(){
+    var head = document.getElementById('printHead'), app = document.getElementById('app');
+    if(head && app && app.firstChild) app.insertBefore(head, app.firstChild);
+  })();
+
+  function fields(){ return [].slice.call(form.querySelectorAll('input,select,textarea')).filter(function(e){return e.id;}); }
+  function segs(){ return [].slice.call(document.querySelectorAll('#form .seg[id]')); }
+
+  /* ---------- วางตัวเลขที่มีคอมมา ----------
+     ช่องเป็น type=number ถ้าวาง "9,500,000" เบราว์เซอร์ทิ้งทั้งก้อน ช่องกลายเป็นว่าง
+     ดักไว้ ตัดคอมมากับช่องว่างออกก่อน แล้วค่อยใส่ให้ */
+  document.addEventListener('paste', function(e){
+    var el = e.target;
+    if(!el || el.tagName !== 'INPUT' || el.type !== 'number') return;
+    var txt = (e.clipboardData || window.clipboardData);
+    if(!txt) return;
+    var raw = txt.getData('text');
+    if(raw == null) return;
+    var clean = String(raw).replace(/[,\s ฿]/g,'').replace(/[^0-9.\-]/g,'');
+    if(clean === '' || clean === raw) return;
+    e.preventDefault();
+    el.value = clean;
+    el.dispatchEvent(new Event('input',{bubbles:true}));
+    el.dispatchEvent(new Event('change',{bubbles:true}));
+  }, true);
+
+  /* ---------- เก็บค่าที่กรอกไว้ ----------
+     รีเฟรชหรือสลับแอปบนมือถือแล้วค่าไม่หาย */
+  var hint = document.getElementById('saveHint');
+  var saveT = 0;
+  function save(){
+    try{
+      var d = {v:1, f:{}, s:{}, o:{}};
+      fields().forEach(function(e){ d.f[e.id] = e.value; });
+      segs().forEach(function(box){
+        var on = box.querySelector('button[aria-pressed="true"]');
+        if(on) d.s[box.id] = on.getAttribute('data-v');
+      });
+      document.querySelectorAll('details[id]').forEach(function(x){ d.o[x.id] = x.open; });
+      localStorage.setItem(KEY, JSON.stringify(d));
+      if(hint) hint.textContent = 'บันทึกค่าที่กรอกไว้แล้ว เปิดใหม่ไม่ต้องกรอกซ้ำ';
+    }catch(err){ if(hint) hint.textContent = 'เบราว์เซอร์นี้เก็บค่าไว้ให้ไม่ได้'; }
+  }
+  function saveSoon(){ clearTimeout(saveT); saveT = setTimeout(save, 400); }
+
+  function restore(){
+    var d;
+    try{ d = JSON.parse(localStorage.getItem(KEY) || 'null'); }catch(err){ return false; }
+    if(!d || !d.f) return false;
+    var byId = {};
+    fields().forEach(function(e){ byId[e.id] = e; });
+    /* จำนวนคนต้องตั้งก่อน เพราะตารางรายคนถูกสร้างใหม่ตามจำนวน */
+    if(d.f.people && byId.people){
+      byId.people.value = d.f.people;
+      byId.people.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    Object.keys(d.s||{}).forEach(function(id){
+      var box = document.getElementById(id); if(!box) return;
+      var btn = box.querySelector('button[data-v="'+d.s[id]+'"]');
+      if(btn && btn.getAttribute('aria-pressed') !== 'true') btn.click();
+    });
+    Object.keys(d.o||{}).forEach(function(id){
+      var x = document.getElementById(id); if(x) x.open = !!d.o[id];
+    });
+    fields().forEach(function(e){
+      if(e.id === 'people') return;
+      if(d.f[e.id] !== undefined && d.f[e.id] !== null) e.value = d.f[e.id];
+    });
+    form.dispatchEvent(new Event('input',{bubbles:true}));
+    form.dispatchEvent(new Event('change',{bubbles:true}));
+    if(hint) hint.textContent = 'โหลดค่าที่เคยกรอกไว้กลับมาแล้ว';
+    return true;
+  }
+
+  form.addEventListener('input', saveSoon);
+  form.addEventListener('change', saveSoon);
+  form.addEventListener('click', function(e){ if(e.target.closest('button')) saveSoon(); });
+  document.querySelectorAll('details[id]').forEach(function(x){ x.addEventListener('toggle', saveSoon); });
+
+  /* หน้าถูกปลดล็อกแล้วค่อยโหลดค่ากลับ */
+  function whenUnlocked(fn){
+    var app = document.getElementById('app');
+    if(app && !app.hidden){ fn(); return; }
+    var n = 0, t = setInterval(function(){
+      if(++n > 600){ clearInterval(t); return; }
+      var a = document.getElementById('app');
+      if(a && !a.hidden){ clearInterval(t); fn(); }
+    }, 100);
+  }
+  whenUnlocked(function(){ restore(); });
+
+  /* ---------- ล้างค่า ---------- */
+  var btnReset = document.getElementById('btnReset');
+  if(btnReset) btnReset.addEventListener('click', function(){
+    if(!confirm('ล้างค่าที่กรอกไว้ทั้งหมด แล้วเริ่มใหม่?')) return;
+    try{ localStorage.removeItem(KEY); }catch(err){}
+    location.reload();
+  });
+
+  /* ---------- พิมพ์ ---------- */
+  var btnPrint = document.getElementById('btnPrint');
+  if(btnPrint) btnPrint.addEventListener('click', function(){
+    var meta = document.getElementById('printMeta');
+    if(meta){
+      var g = function(id){ var e = document.getElementById(id); return e ? e.value : ''; };
+      var n = function(x){ return Number(x||0).toLocaleString('th-TH'); };
+      meta.textContent = 'รายได้ ' + n(g('revenue')) + ' บาท · ต้นทุน ' + n(g('cost')) +
+        ' บาท · คนทำงาน ' + g('people') + ' คน · พิมพ์เมื่อ ' +
+        new Date().toLocaleDateString('th-TH',{year:'numeric',month:'long',day:'numeric'}) +
+        ' · เครื่องคำนวณของแป๊ะยิ้มเล่าเรื่อง';
+    }
+    window.print();
+  });
+
+  /* ---------- คัดลอกผลสรุป ----------
+     ดึงจากตารางที่แสดงอยู่จริง ตัวเลขจึงตรงกับที่เห็นบนจอเสมอ */
+  function summaryText(){
+    var g = function(id){ var e = document.getElementById(id); return e ? (e.value !== undefined ? e.value : e.textContent) : ''; };
+    var n = function(x){ return Number(x||0).toLocaleString('th-TH'); };
+    var L = [];
+    L.push('เครื่องคำนวณ จดบริษัทคุ้มไหม ปีภาษี 2569 — แป๊ะยิ้มเล่าเรื่อง');
+    L.push('รายได้ ' + n(g('revenue')) + ' บาท · ต้นทุน ' + n(g('cost')) + ' บาท · คนทำงาน ' + g('people') + ' คน');
+    L.push('กำไรก่อนจ่ายเจ้าของ ' + (document.getElementById('kProfit')||{}).textContent + ' บาท');
+    L.push('');
+    var note = document.getElementById('paidNote');
+    if(note && note.innerText.trim()){ L.push(note.innerText.trim()); L.push(''); }
+    L.push('เรียงทุกทางเลือก (ภาษีรวม | ค่าทำบัญชี | จ่ายรวมทั้งปี | เงินเหลือถึงมือ)');
+    [].forEach.call(document.querySelectorAll('#rankBody tr'), function(r, i){
+      var c = r.cells;
+      if(c.length < 5) return;
+      L.push((i+1) + '. ' + c[0].textContent.trim() + ' | ' + c[1].textContent.trim() + ' | ' +
+             c[2].textContent.trim() + ' | ' + c[3].textContent.trim() + ' | ' + c[4].textContent.trim());
+    });
+    L.push('');
+    L.push('ตัวเลขนี้เป็นการประมาณการเพื่อใช้ตัดสินใจ ไม่ใช่การยื่นแบบ');
+    L.push('ควรตรวจกับผู้ทำบัญชีและกฎหมายฉบับล่าสุดก่อนตัดสินใจจริง');
+    return L.join('\n');
+  }
+  var btnCopy = document.getElementById('btnCopy');
+  if(btnCopy) btnCopy.addEventListener('click', function(){
+    var txt = summaryText(), done = function(ok){
+      btnCopy.textContent = ok ? 'คัดลอกแล้ว' : 'คัดลอกไม่ได้ กดค้างเพื่อเลือกเอง';
+      setTimeout(function(){ btnCopy.textContent = 'คัดลอกผลสรุป'; }, 2200);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ done(true); }, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta); done(ok);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>
+
+<!-- ===== MOBILE PATCH v3 — วางก่อน </body> ===== -->
+<style id="mobile-patch">
+/* สีของแพตช์ กำหนดเองทั้งหมด ไม่พึ่งตัวแปรของธีม จะได้อ่านออกทุกเครื่อง */
+:root{
+  --mp-card:#FFFFFF; --mp-text:#0E2033; --mp-label:#5A6B7C;
+  --mp-line:#D3DCE4; --mp-best-bg:#E8F5EE; --mp-best-line:#1B6E4B;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --mp-card:#141F2A; --mp-text:#E7EEF5; --mp-label:#9FB2C4;
+    --mp-line:#2B3D4F; --mp-best-bg:#12302A; --mp-best-line:#6ED3A2;
+  }
+}
+:root[data-theme="dark"]{
+  --mp-card:#141F2A; --mp-text:#E7EEF5; --mp-label:#9FB2C4;
+  --mp-line:#2B3D4F; --mp-best-bg:#12302A; --mp-best-line:#6ED3A2;
+}
+
+@media (max-width:800px){
+  input,select,textarea{font-size:16px !important}
+  input,select,button,.seg>*{min-height:44px}
+
+  .scroll{overflow-x:visible !important}
+  table.m-card{width:100% !important;min-width:0 !important;display:block}
+  table.m-card thead{display:none}
+  table.m-card tbody,table.m-card tr,table.m-card td,table.m-card th{display:block;width:auto !important}
+
+  table.m-card tr{
+    /* contain บอกเบราว์เซอร์ว่าการ์ดใบนี้ไม่กระทบใบอื่น
+       สร้างตารางผลลัพธ์ใหม่แล้วไม่ต้องจัดหน้าใหม่ทั้งหน้า */
+    contain:layout style;
+    border:1px solid var(--mp-line);border-radius:12px;
+    margin:0 0 10px;padding:12px 14px;
+    background:var(--mp-card);color:var(--mp-text);
+  }
+  table.m-card tr.best{border-color:var(--mp-best-line);border-width:2px;background:var(--mp-best-bg)}
+  table.m-card tr.best td,table.m-card tr.best th{background:transparent !important;box-shadow:none !important}
+
+  table.m-card td,table.m-card th{
+    border:0 !important;padding:5px 0 !important;text-align:left !important;
+    color:var(--mp-text) !important;background:transparent !important;
+  }
+  table.m-card td.m-head,table.m-card th.m-head{
+    font-weight:700;font-size:15px;line-height:1.35;
+    padding:0 0 8px !important;margin-bottom:6px;
+    border-bottom:1px solid var(--mp-line) !important;
+  }
+  table.m-card td.m-val{
+    display:flex;align-items:baseline;justify-content:space-between;gap:14px;font-size:14px;
+  }
+  table.m-card td.m-val::before{
+    content:attr(data-label);flex:0 0 auto;max-width:58%;
+    color:var(--mp-label);font-weight:500;font-size:13px;line-height:1.3;
+  }
+  /* ช่องที่มีกล่องกรอก ห้ามซ่อน ป้ายชื่อซ้าย กล่องกรอกขวา */
+  table.m-card td.m-field{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0 !important;
+  }
+  table.m-card td.m-field::before{
+    content:attr(data-label);flex:1 1 auto;
+    color:var(--mp-label);font-weight:500;font-size:13px;line-height:1.3;
+  }
+  /* ช่องกรอกบางอันถูกห่อด้วย span ต้องกำหนดขนาดที่ลูกตัวสุดท้ายของเซลล์
+     ไม่ใช่ที่ input โดยตรง ไม่งั้นเปอร์เซ็นต์จะไปคิดจาก span ที่แคบอยู่แล้ว */
+  table.m-card td.m-field > *:last-child{flex:0 0 140px;max-width:56%}
+  table.m-card td.m-field input,
+  table.m-card td.m-field select,
+  table.m-card td.m-field textarea{
+    width:100%;max-width:100%;box-sizing:border-box;text-align:right;
+  }
+  table.m-card td.m-empty{display:none}
+  table.m-card td.bar-cell{display:none !important}
+
+  /* เครื่องคำนวณค่าลดหย่อน ตารางเดิมตั้งคอลัมน์ตายตัว 204px + 110px รวม 314px
+     ซึ่งกว้างกว่าจอมือถือ ช่องกรอกเลยถูกบีบเหลือ 67px ทำให้กรอกเลขหลักแสนลำบาก */
+  .drow{grid-template-columns:minmax(0,1fr) 136px !important;align-items:center;gap:10px}
+  .drow .inp{width:100%}
+  .drow .inp input{min-width:0}
+
+  details>summary{padding:10px 0;line-height:1.45}
+}
+
+@media (min-width:801px) and (max-width:1100px){
+  .cols{grid-template-columns:minmax(0,1fr) !important}
+  .cols>*{min-width:0}
+}
+@media (pointer:coarse){
+  input,select,textarea{font-size:16px !important}
+  input,select,button,.seg>*{min-height:44px}
+}
+</style>
+<script>
+/* ===== MOBILE PATCH — ตัวติดป้ายชื่อช่องบนมือถือ v4 =====
+   v3 กระตุกเพราะ 3 เรื่อง แก้ครบแล้วในนี้
+   1) ใช้ innerText อ่านทุกเซลล์ → บังคับให้เบราว์เซอร์คำนวณ layout ใหม่ทุกครั้ง
+      วัดได้ 11.8 ms ต่อรอบบนเครื่องแรง บนมือถือหนักกว่านี้หลายเท่า
+      เปลี่ยนเป็น textContent → 0.3 ms เร็วขึ้นราว 40 เท่า
+   2) ทุกครั้งที่ผลลัพธ์ถูกสร้างใหม่ มันไล่ติดป้ายตารางทั้ง 8 ตัว
+      ทั้งที่ตารางช่องกรอก (65 ช่อง) ไม่ได้เปลี่ยนเลย → ติดเฉพาะตารางที่เปลี่ยนจริง
+   3) ตั้ง setTimeout 80ms แล้ว disconnect/reconnect observer ทุกรอบ
+      → ใช้ requestAnimationFrame ทำหลังวาดจอ และไม่ต้อง disconnect
+         เพราะเราแก้แค่ attribute กับ class ซึ่งไม่ใช่ childList ที่เราเฝ้าอยู่
+   แถม: ถ้าจอไม่ได้อยู่โหมดการ์ด (กว้างเกิน 800px) ไม่ต้องติดป้ายเลย ไม่เสียแรงฟรี */
+(function(){
+  var FIELD = 'input,select,textarea,button';
+  var CARD_Q = window.matchMedia ? window.matchMedia('(max-width:800px)') : null;
+  function cardMode(){ return CARD_Q ? CARD_Q.matches : (window.innerWidth <= 800); }
+
+  /* อ่านชื่อหัวตารางจาก innerHTML เพราะบนมือถือ thead ถูกซ่อน (display:none)
+     innerText จะได้ค่าว่าง ป้ายชื่อหาย — บัคนี้เจอมาแล้วใน v1
+     แล้วจำไว้ต่อแถวหัวเดิม ไม่ต้องแปลงซ้ำทุกรอบ */
+  function headLabels(t){
+    var head = t.tHead && t.tHead.rows.length ? t.tHead.rows[t.tHead.rows.length-1] : t.rows[0];
+    if(!head) return null;
+    if(t.__mpHead === head && t.__mpLabels) return t.__mpLabels;
+    t.__mpHead = head;
+    t.__mpLabels = [].map.call(head.cells, function(c){
+      return (c.innerHTML||'').replace(/<br\s*\/?>/gi,' ')
+             .replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ')
+             .replace(/\s+/g,' ').trim();
+    });
+    return t.__mpLabels;
+  }
+
+  function tag(t){
+    if(!t || !t.rows || !t.rows.length) return;
+    var names = headLabels(t);
+    if(!names) return;
+    var head = t.__mpHead;
+    var body = t.tBodies.length ? t.tBodies[0].rows : t.rows;
+    for(var ri=0; ri<body.length; ri++){
+      var r = body[ri];
+      if(r === head) continue;
+      for(var i=0; i<r.cells.length; i++){
+        var c = r.cells[i];
+        var has = !!c.querySelector(FIELD);
+        var cls;
+        if(i===0 && !has){ cls = 'm-head'; }
+        else if(has){ cls = 'm-field'; }
+        else {
+          var v = (c.textContent||'').trim();
+          cls = (v==='' || v==='-' || v==='—') ? 'm-empty' : 'm-val';
+        }
+        if(i!==0 || has){
+          var lb = names[i] || '';
+          if(c.getAttribute('data-label') !== lb) c.setAttribute('data-label', lb);
+        }
+        if(!c.classList.contains(cls)){
+          c.classList.remove('m-head','m-val','m-field','m-empty');
+          c.classList.add(cls);
+        }
+      }
+    }
+    if(!t.classList.contains('m-card')) t.classList.add('m-card');
+  }
+
+  function ownerTable(n){
+    while(n && n.nodeType === 1){
+      if(n.tagName === 'TABLE') return n;
+      n = n.parentNode;
+    }
+    return null;
+  }
+
+  var dirty = [], queued = false;
+  var raf = window.requestAnimationFrame
+    ? window.requestAnimationFrame.bind(window)
+    : function(f){ return setTimeout(f, 16); };
+
+  function flush(){
+    queued = false;
+    var list = dirty; dirty = [];
+    if(!cardMode()) return;            /* จอใหญ่ ไม่ต้องติดป้าย */
+    for(var i=0;i<list.length;i++) tag(list[i]);
+  }
+  function mark(t){
+    if(!t) return;
+    if(dirty.indexOf(t) < 0) dirty.push(t);
+    if(queued) return;
+    queued = true;
+    raf(function(){ setTimeout(flush, 0); });   /* ทำหลังวาดจอเสร็จ จอจะไม่สะดุด */
+  }
+
+  function markAll(){
+    var ts = document.querySelectorAll('table');
+    for(var i=0;i<ts.length;i++) mark(ts[i]);
+  }
+
+  var mo = new MutationObserver(function(ms){
+    for(var i=0;i<ms.length;i++){
+      var m = ms[i];
+      if(m.type !== 'childList' || !m.addedNodes.length) continue;
+      var t = ownerTable(m.target);
+      if(t){ mark(t); continue; }
+      for(var j=0;j<m.addedNodes.length;j++){
+        var n = m.addedNodes[j];
+        if(!n || n.nodeType !== 1) continue;
+        if(n.tagName === 'TABLE'){ mark(n); }
+        else if(n.querySelectorAll){
+          var inner = n.querySelectorAll('table');
+          for(var k=0;k<inner.length;k++) mark(inner[k]);
+        }
+      }
+    }
+  });
+
+  markAll();
+  mo.observe(document.body, {childList:true, subtree:true});
+
+  /* หมุนจอ หรือสลับโหมด ให้ติดป้ายใหม่ทั้งหมด */
+  if(CARD_Q){
+    if(CARD_Q.addEventListener) CARD_Q.addEventListener('change', markAll);
+    else if(CARD_Q.addListener) CARD_Q.addListener(markAll);
+  }
+  window.addEventListener('orientationchange', markAll);
+})();
+</script>
+
+<!-- ===== เวอร์ชันทดลองใช้ฟรี =====
+     ใช้เครื่องยนต์คำนวณตัวเดียวกับตัวเต็มทุกบรรทัด ไม่ได้เขียนสูตรใหม่
+     ฟอร์มเดิมกับผลลัพธ์เดิมถูกซ่อนไว้ ไม่ได้ลบ เพราะเครื่องยนต์ยังต้องอ่านค่าจากช่องพวกนั้น
+     ตัวนี้แค่เพิ่มฟอร์มย่อ 3 ช่อง แล้วเขียนค่าลงช่องเดิม จากนั้นอ่านผลจากตารางที่เครื่องยนต์สร้าง -->
+<style>
+  #gate{display:none !important}
+  #app > .wrap > *, #app .cols, #app .verdict, #app .panel, #app form#form, #app details, #app .cta, #app footer{display:none !important}
+  #app .free-card{display:block !important}
+  .free-card{
+    background:var(--surface,#fff); border:1px solid var(--hair,#D3DCE4); border-radius:16px;
+    padding:20px 22px; margin:0 0 16px; box-shadow:0 1px 3px rgba(0,0,0,.05);
+  }
+  .free-card h2{margin:0 0 4px; font-size:19px; line-height:1.35}
+  .free-card .sub{margin:0 0 16px; font-size:14px; color:var(--muted,#5A6B7C); line-height:1.5}
+  .free-row{display:flex; align-items:center; gap:12px; margin:0 0 12px; flex-wrap:wrap}
+  .free-row label{flex:1 1 190px; font-size:15px; line-height:1.4}
+  .free-row .f-in{flex:0 0 170px; display:flex; align-items:center; gap:6px}
+  .free-row input{
+    width:100%; font-size:16px; padding:11px 12px; text-align:right;
+    border:1px solid var(--hair,#D3DCE4); border-radius:10px; min-height:44px;
+    background:var(--surface,#fff); color:var(--ink,#0E2033);
+  }
+  .free-row .unit{font-size:13px; color:var(--muted,#5A6B7C); flex:0 0 auto}
+  .free-hint{font-size:13px; color:var(--muted,#5A6B7C); margin:14px 0 0; line-height:1.55}
+  .free-verdict{border-radius:14px; padding:18px 20px; margin:4px 0 14px; border:2px solid}
+  .free-verdict.win{border-color:#1B6E4B; background:#E8F5EE; color:#0E2033}
+  .free-verdict.lose{border-color:#C06A2B; background:#FBF0E6; color:#0E2033}
+  .free-verdict .vhead{font-size:14px; font-weight:600; margin:0 0 6px; opacity:.85}
+  .free-verdict .vbig{font-size:26px; font-weight:800; line-height:1.25; margin:0 0 6px}
+  .free-verdict .vsub{font-size:14px; line-height:1.55; margin:0}
+  .free-cmp{margin:0 0 6px}
+  .free-cmp .r{display:flex; align-items:flex-end; justify-content:space-between; gap:14px;
+    padding:12px 0; border-bottom:1px solid var(--hair,#D3DCE4)}
+  .free-cmp .who{flex:1 1 auto; color:var(--muted,#5A6B7C); font-size:13.5px; line-height:1.45; min-width:0}
+  .free-cmp .who b{display:block; color:var(--ink,#0E2033); font-size:15px; font-weight:600; margin:0 0 2px}
+  .free-cmp .num{flex:0 0 auto; font-weight:700; font-size:17px; white-space:nowrap;
+    font-variant-numeric:tabular-nums}
+  .free-cmp .num .u{font-size:12px; font-weight:500; color:var(--muted,#5A6B7C); margin-left:3px}
+  .free-lock{border:1px dashed var(--hair,#D3DCE4); border-radius:14px; padding:16px 18px; margin:16px 0 0}
+  .free-lock h3{margin:0 0 10px; font-size:15px}
+  .free-lock ul{margin:0; padding:0 0 0 20px}
+  .free-lock li{font-size:14px; line-height:1.75; color:var(--muted,#5A6B7C)}
+  .free-btn{
+    display:inline-block; margin:14px 8px 0 0; padding:13px 22px; border-radius:11px;
+    font-size:15px; font-weight:700; text-decoration:none; min-height:44px; line-height:1.4;
+    background:#1B6E4B; color:#fff; border:none; cursor:pointer;
+  }
+  .free-btn.ghost{background:transparent; color:#1B6E4B; border:2px solid #1B6E4B}
+  @media (max-width:600px){
+    .free-card{padding:18px 16px}
+    .free-row{display:block; margin:0 0 16px}
+    .free-row label{display:block; margin:0 0 6px}
+    .free-row .f-in{display:flex; width:100%}
+    .free-verdict .vbig{font-size:22px}
+    .free-btn{display:block; margin:12px 0 0; text-align:center}
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .free-verdict.win{background:#12302A; color:#E7EEF5; border-color:#6ED3A2}
+    :root:not([data-theme="light"]) .free-verdict.lose{background:#33251A; color:#E7EEF5; border-color:#E0A06A}
+  }
+</style>
+
+<div class="free-card" id="freeForm">
+  <h2>จดบริษัทคุ้มไหม — ลองกรอกดู</h2>
+  <p class="sub">ใส่ 3 ตัวเลขของธุรกิจคุณ แล้วดูว่าจ่ายรวมทั้งปีต่างกันเท่าไหร่ · ปีภาษี 2569</p>
+
+  <div class="free-row">
+    <label for="f_rev">รายได้ทั้งปี ก่อนหักอะไร</label>
+    <span class="f-in"><input id="f_rev" type="number" min="0" step="100000" inputmode="numeric" value="5000000"><span class="unit">บาท</span></span>
+  </div>
+  <div class="free-row">
+    <label for="f_cost">ต้นทุนและค่าใช้จ่ายจริงทั้งปี</label>
+    <span class="f-in"><input id="f_cost" type="number" min="0" step="100000" inputmode="numeric" value="4250000"><span class="unit">บาท</span></span>
+  </div>
+  <div class="free-row">
+    <label for="f_people">คนที่ทำงานจริง รวมตัวเอง</label>
+    <span class="f-in"><input id="f_people" type="number" min="1" max="5" step="1" inputmode="numeric" value="2"><span class="unit">คน</span></span>
+  </div>
+
+  <p class="free-hint">
+    ตัวทดลองนี้ใช้ค่าตั้งต้นกลางๆ — ค่าทำบัญชีบุคคล 30,000 / หจก. 30,000 / บริษัท 45,000 บาทต่อปี
+    ค่าลดหย่อนพื้นฐาน 60,000 กรรมการไม่เข้าประกันสังคม และหักค่าใช้จ่ายเหมา 60%
+    <br>ของจริงแต่ละคนไม่เท่ากัน ตัวเต็มแก้ได้ทุกช่อง
+  </p>
+</div>
+
+<div class="free-card" id="freeResult"></div>
+
+<div class="free-card" id="freeCta">
+  <div class="free-lock">
+    <h3>สิ่งที่ตัวทดลองยังไม่แสดง</h3>
+    <ul>
+      <li>ตารางครบ 9 ทางเลือก ว่าแต่ละทางต่างกันกี่บาท</li>
+      <li>แยกให้เห็นว่าภาษีไปอยู่ตรงไหน — นิติบุคคล บุคคล หัก ณ ที่จ่าย ประกันสังคม</li>
+      <li>ควรตั้งเงินเดือนกรรมการเท่าไหร่ถึงยังคุ้มกว่าจ่ายปันผล</li>
+      <li>เครดิตภาษีเงินปันผล ม.47 ทวิ ขอคืนได้เท่าไหร่</li>
+      <li>ใส่สัดส่วนหุ้นและค่าลดหย่อนแยกรายคน</li>
+      <li>กดพิมพ์เป็น PDF ส่งให้ผู้ทำบัญชี</li>
+    </ul>
+  </div>
+  <a class="free-btn" id="freeBuy" href="https://taxpaeyim.com/ebook-sme-company-tax.html" target="_blank" rel="noopener">ดูตัวเต็ม + ebook + วิดีโอสอน</a>
+  <a class="free-btn ghost" id="freeAsk" href="https://lin.ee/sj45zDY" target="_blank" rel="noopener">ผลก้ำกึ่ง ทักมาถาม</a>
+  <p class="free-hint">
+    ตัวเลขนี้เป็นการประมาณการเพื่อใช้ตัดสินใจ ไม่ใช่การยื่นแบบ
+    ควรตรวจกับผู้ทำบัญชีและกฎหมายฉบับล่าสุดก่อนตัดสินใจจริง
+    <br>แป๊ะยิ้มเล่าเรื่อง · taxpaeyim.com
+  </p>
+</div>
+
+<script>
+(function(){
+  var money=function(n){ return Math.round(n).toLocaleString('en-US'); };
+  function g(id){ return document.getElementById(id); }
+
+  /* ย้ายการ์ดฟรีเข้าไปใน #app และเปิด #app ให้แสดง (ไม่มีรหัสผ่าน) */
+  var app=g('app'); if(!app) return;
+  app.hidden=false;
+  var host=app.querySelector('.wrap')||app;
+  ['freeForm','freeResult','freeCta'].forEach(function(id){ host.appendChild(g(id)); });
+
+  /* เขียนค่าจากฟอร์มย่อ ลงช่องเดิมของเครื่องยนต์ */
+  var map={f_rev:'revenue', f_cost:'cost', f_people:'people'};
+  function push(){
+    Object.keys(map).forEach(function(k){
+      var src=g(k), dst=g(map[k]); if(!src||!dst) return;
+      dst.value=src.value;
+      dst.dispatchEvent(new Event('input',{bubbles:true}));
+      dst.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+  }
+  Object.keys(map).forEach(function(k){
+    var el=g(k); if(el) el.addEventListener('input', push);
+  });
+
+  /* อ่านผลจากตารางที่เครื่องยนต์สร้าง แล้วสรุปแบบย่อ */
+  function num(s){ return Number(String(s).replace(/[^0-9.-]/g,'')); }
+  function render(){
+    var body=g('rankBody'); if(!body) return false;
+    var bp=null, bc=null;
+    [].forEach.call(body.rows, function(r){
+      if(r.cells.length<5) return;
+      var o={name:r.cells[0].textContent.trim(), paid:num(r.cells[3].textContent), take:num(r.cells[4].textContent)};
+      if(/^บุคคลธรรมดา/.test(o.name)){ if(!bp||o.paid<bp.paid) bp=o; }
+      else { if(!bc||o.paid<bc.paid) bc=o; }
+    });
+    if(!bp||!bc) return false;
+    var profit=num((g('kProfit')||{textContent:'0'}).textContent);
+    var d=bc.paid-bp.paid;                      /* บวก = จดแล้วแพงกว่า */
+    var win=d<0, same=Math.abs(d)<1;
+    var head, big, sub;
+    if(same){
+      head='ผลออกมาเท่ากันพอดี'; big='จ่ายรวมเท่ากันทั้งสองทาง';
+      sub='ให้ตัดสินด้วยเรื่องอื่นแทน เช่น ความรับผิดเมื่อมีหนี้ และความน่าเชื่อถือกับคู่ค้า';
+    } else if(win){
+      head='เคสนี้ จดนิติบุคคลได้เปรียบ';
+      big='จดแล้วจ่ายรวมถูกกว่า '+money(-d)+' บาทต่อปี';
+      sub = (-d<15000)
+        ? 'แต่ส่วนต่างระดับนี้ถือว่าก้ำกึ่ง เล็กกว่าส่วนต่างของใบเสนอราคาค่าทำบัญชีสองเจ้าทั่วไป ควรขอราคาจริงมาก่อนตัดสินใจ'
+        : 'รวมค่าทำบัญชีและสอบบัญชีของทั้งสองฝั่งแล้ว';
+    } else {
+      head='เคสนี้ ยังไม่ควรจด';
+      big='จดแล้วจ่ายรวมแพงกว่า '+money(d)+' บาทต่อปี';
+      sub = (d<15000)
+        ? 'แต่ส่วนต่างระดับนี้ถือว่าก้ำกึ่ง ถ้าต่อค่าทำบัญชีได้ถูกลงกว่านี้ ผลอาจพลิกได้ ควรขอราคาจริงมาเทียบก่อน'
+        : 'ภาษีอาจถูกลงจริง แต่ค่าทำบัญชีและสอบบัญชีกินส่วนต่างหมด';
+    }
+    g('freeResult').innerHTML =
+      '<h2>ผลของเคสคุณ</h2>'+
+      '<p class="sub">กำไรก่อนจ่ายเจ้าของ '+money(profit)+' บาทต่อปี</p>'+
+      '<div class="free-verdict '+(win&&!same?'win':(same?'win':'lose'))+'">'+
+        '<p class="vhead">'+head+'</p>'+
+        '<p class="vbig">'+big+'</p>'+
+        '<p class="vsub">'+sub+'</p>'+
+      '</div>'+
+      '<div class="free-cmp">'+
+        '<div class="r"><div class="who"><b>อยู่บุคคลธรรมดา</b>ทางที่ดีที่สุด · '+bp.name.replace(/^บุคคลธรรมดา\s*/,'')+'</div>'+
+             '<div class="num">'+money(bp.paid)+'<span class="u">บาท</span></div></div>'+
+        '<div class="r"><div class="who"><b>จดนิติบุคคล</b>ทางที่ดีที่สุด · '+bc.name.replace(/\s*ใช้ทางเลือกที่ดีที่สุด/,'')+'</div>'+
+             '<div class="num">'+money(bc.paid)+'<span class="u">บาท</span></div></div>'+
+      '</div>'+
+      '<p class="free-hint"><b>จ่ายรวมทั้งปี</b> คือเงินที่ออกจากกระเป๋าจริง = ภาษีทุกชนิด + ค่าทำบัญชีและสอบบัญชี + ประกันสังคม<br>'+
+      'ภาษีที่ถูกกว่าแต่ค่าบัญชีแพงกว่า อาจจ่ายรวมมากกว่าก็ได้</p>';
+  }
+
+  /* ล้างผลลัพธ์ส่วนที่เป็นของตัวเต็มทิ้งหลังอ่านค่าแล้ว
+     เพื่อไม่ให้เปิด devtools สั่งโชว์ panel แล้วได้เนื้อหาตัวเต็มไปฟรี
+     personRows ไม่ล้าง เพราะเป็นช่องกรอกที่เครื่องยนต์ต้องอ่าน */
+  var WIPE=['rankBody','coBody','lpBody','peBody','ppBody','salBody','dCapNotes','flags'];
+  var wiping=false;
+  function wipe(){
+    wiping=true;
+    WIPE.forEach(function(id){ var e=g(id); if(e) e.innerHTML=''; });
+    setTimeout(function(){ wiping=false; }, 0);
+  }
+
+  /* ตารางถูกสร้างใหม่ทุกครั้งที่คำนวณ เฝ้าดูแล้วค่อยสรุป */
+  var body=g('rankBody');
+  if(body && window.MutationObserver){
+    var q=false;
+    new MutationObserver(function(){
+      if(wiping || q) return; q=true;
+      requestAnimationFrame(function(){ q=false; if(render()!==false) wipe(); });
+    }).observe(body,{childList:true,subtree:true});
+  }
+  push();
+  setTimeout(render,300);
+})();
+</script>
+
+</body>
+</html>
