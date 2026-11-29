@@ -239,6 +239,36 @@
     .salary-table th { background: var(--dark); color: #fff; padding: 10px 14px; text-align: left; font-weight: 700; }
     .salary-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
     .salary-table tr:last-child td { border-bottom: none; }
+    /* Demo Calculator */
+    .demo-calc-box { background: var(--dark); border-radius: var(--radius); padding: 36px 32px; color: #fff; }
+    .demo-calc-label { font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); margin-bottom: 10px; display: block; }
+    .demo-calc-slider-wrap { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; }
+    .demo-calc-slider { flex: 1; accent-color: var(--gold); cursor: pointer; height: 6px; }
+    .demo-calc-rev-value { font-size: 28px; font-weight: 800; color: var(--gold); min-width: 150px; text-align: right; }
+    .demo-calc-assumption { font-size: 13px; color: rgba(255,255,255,0.45); margin-bottom: 28px; }
+    .demo-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+    .demo-col { background: rgba(255,255,255,0.07); border-radius: var(--radius-sm); padding: 24px; position: relative; }
+    .demo-col.is-best { background: rgba(176,125,46,0.2); border: 1.5px solid var(--gold); }
+    .demo-col-badge {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+      background: var(--gold); color: #fff; font-size: 11px; font-weight: 800;
+      padding: 3px 14px; border-radius: 100px; white-space: nowrap; letter-spacing: 0.05em;
+    }
+    .demo-col-name { font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.7); margin-bottom: 16px; }
+    .demo-col-sublabel { font-size: 11px; color: rgba(255,255,255,0.35); margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .demo-col-tax { font-size: 22px; font-weight: 800; color: #FC8181; margin-bottom: 14px; }
+    .demo-col-left { font-size: 26px; font-weight: 800; color: #68D391; }
+    .demo-diff-row { text-align: center; font-size: 16px; color: rgba(255,255,255,0.7); margin-bottom: 20px; min-height: 32px; }
+    .demo-diff-row strong { color: var(--gold); font-size: 22px; margin: 0 6px; }
+    .demo-calc-note {
+      font-size: 13px; color: rgba(255,255,255,0.35); line-height: 1.65;
+      border-top: 1px solid rgba(255,255,255,0.1); padding-top: 16px; margin-bottom: 24px;
+    }
+    @media (max-width: 600px) {
+      .demo-calc-box { padding: 24px 18px; }
+      .demo-compare { grid-template-columns: 1fr; }
+      .demo-calc-rev-value { font-size: 22px; min-width: 120px; }
+    }
     /* Testimonials grid */
     .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .testimonial-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
