@@ -601,6 +601,44 @@
       </div>
     </div>
 
+    <!-- Demo Calculator -->
+    <div class="detail-section reveal">
+      <div class="detail-label">ทดลองใช้เครื่องคำนวณ</div>
+      <h2 class="detail-title">ลองใส่รายได้ของคุณ — เห็นผลทันที</h2>
+      <p style="font-size:16px;color:var(--gray);line-height:1.7;margin-bottom:28px;">ประมาณการเบื้องต้น · ค่าใช้จ่าย 40% · เจ้าของ 1 คน · ยังไม่รวมค่าทำบัญชี — <strong style="color:var(--dark);">เครื่องคำนวณเต็มรูปแบบรองรับ 6 ทางเลือก รายคน ค่าลดหย่อนครบ</strong></p>
+      <div class="demo-calc-box">
+        <label class="demo-calc-label">รายได้ต่อปี (บาท)</label>
+        <div class="demo-calc-slider-wrap">
+          <input type="range" id="demoSlider" min="500000" max="15000000" step="100000" value="3000000" class="demo-calc-slider">
+          <div class="demo-calc-rev-value" id="demoRevVal">3,000,000</div>
+        </div>
+        <div class="demo-calc-assumption">สมมติ: กำไรสุทธิ <strong id="demoProfitVal" style="color:rgba(255,255,255,0.75);">1,800,000</strong> บาท</div>
+        <div class="demo-compare">
+          <div class="demo-col" id="demoPitCol">
+            <div class="demo-col-badge" id="demoPitBadge" hidden>ประหยัดกว่า</div>
+            <div class="demo-col-name">บุคคลธรรมดา</div>
+            <div class="demo-col-sublabel">ภาษีรวม</div>
+            <div class="demo-col-tax" id="demoPitTax">—</div>
+            <div class="demo-col-sublabel">เงินเหลือถึงมือ</div>
+            <div class="demo-col-left" id="demoPitLeft">—</div>
+          </div>
+          <div class="demo-col" id="demoCorpCol">
+            <div class="demo-col-badge" id="demoCorpBadge">ประหยัดกว่า</div>
+            <div class="demo-col-name">บริษัท (เงินเดือน + ปันผล)</div>
+            <div class="demo-col-sublabel">ภาษีรวม</div>
+            <div class="demo-col-tax" id="demoCorpTax">—</div>
+            <div class="demo-col-sublabel">เงินเหลือถึงมือ</div>
+            <div class="demo-col-left" id="demoCorpLeft">—</div>
+          </div>
+        </div>
+        <div class="demo-diff-row" id="demoDiffRow"></div>
+        <div class="demo-calc-note">⚠️ ตัวเลขนี้เป็นประมาณการเบื้องต้น ยังไม่รวมค่าทำบัญชี (~20,000–50,000/ปี) ค่าลดหย่อน และตัวแปรอื่นๆ ซึ่งส่งผลต่อผลลัพธ์มาก — เครื่องคำนวณเต็มรูปแบบคำนวณให้ครบทั้ง 6 ทางเลือก</div>
+        <button class="btn-buy-orange" onclick="openPaymentModal('เมื่อไหร่ควรจดบริษัท และจดแล้วต้องทำอะไรบ้าง', '990')" style="max-width:480px;margin:0 auto;">
+          ดูผลเต็มรูปแบบ — รับเครื่องคำนวณ ฿990 →
+        </button>
+      </div>
+    </div>
+
     <!-- Video Bonus -->
     <div class="detail-section reveal">
       <div class="detail-label">วิดีโอแถมฟรี 1 คลิป</div>
