@@ -633,9 +633,15 @@
         </div>
         <div class="demo-diff-row" id="demoDiffRow"></div>
         <div class="demo-calc-note">⚠️ ตัวเลขนี้เป็นประมาณการเบื้องต้น ยังไม่รวมค่าทำบัญชี (~20,000–50,000/ปี) ค่าลดหย่อน และตัวแปรอื่นๆ ซึ่งส่งผลต่อผลลัพธ์มาก — เครื่องคำนวณเต็มรูปแบบคำนวณให้ครบทั้ง 6 ทางเลือก</div>
-        <button class="btn-buy-orange" onclick="openPaymentModal('เมื่อไหร่ควรจดบริษัท และจดแล้วต้องทำอะไรบ้าง', '990')" style="max-width:480px;margin:0 auto;">
-          ดูผลเต็มรูปแบบ — รับเครื่องคำนวณ ฿990 →
-        </button>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:center;max-width:480px;margin:0 auto;">
+          <a href="try.html" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:16px;border-radius:var(--radius-sm);background:rgba(255,255,255,0.12);border:1.5px solid rgba(255,255,255,0.3);color:#fff;font-size:16px;font-weight:700;font-family:var(--font);text-decoration:none;transition:background 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.12)'">
+            🧮 ลองใช้เครื่องคำนวณฟรี (ฉบับทดลอง) →
+          </a>
+          <button class="btn-buy-orange" onclick="openPaymentModal('เมื่อไหร่ควรจดบริษัท และจดแล้วต้องทำอะไรบ้าง', '990')" style="width:100%;margin:0;">
+            ดูผลเต็มรูปแบบ — รับเครื่องคำนวณ ฿990 →
+          </button>
+          <div style="font-size:12px;color:rgba(255,255,255,0.4);text-align:center;">ฉบับฟรี: 9 ทางเลือก · ฉบับเต็ม: 9 ทางเลือก + รายละเอียดรายคน + เครดิตภาษีปันผล + อีกหลายตาราง</div>
+        </div>
       </div>
     </div>
 

@@ -760,7 +760,7 @@
     for(var i=1;i<=MAXP;i++){ s += Math.max(0, num("share"+i)) + Math.max(0, num("work"+i)); }
     return s <= 0;
   }
-  document.getElementById("evenBtn").addEventListener("click", function(){ fillEven(); recalc(); });
+  document.getElementById("evenBtn").addEventListener("click", function(){ fillEven(); setTimeout(recalc, 0); });
   document.getElementById("people").addEventListener("change", function(){
     if(sharesAreBlank()) return;   /* ปล่อยให้ระบบเฉลี่ยเองถ้ายังไม่เคยกรอก */
     fillEven(); recalc();
@@ -775,7 +775,7 @@
         x.setAttribute("aria-pressed", x === b ? "true" : "false");
       });
       segState[id] = parseInt(b.getAttribute("data-v"), 10);
-      recalc();
+      setTimeout(recalc, 0);
     });
   }
   ["raise","sso","sme","vatreg"].forEach(wireSeg);

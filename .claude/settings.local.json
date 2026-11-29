@@ -57,7 +57,9 @@
       "Bash(do)",
       "Bash(sed -i '' 's/border-radius: 50%; object-fit: cover;/border-radius: 50%; object-fit: cover; object-position: center 18%;/g' \"$f\")",
       "Bash(done)",
-      "WebFetch(domain:gemini.google.com)"
+      "WebFetch(domain:gemini.google.com)",
+      "Bash(sed -i '' '778s/      recalc\\(\\);/      setTimeout\\(recalc, 0\\);/' /Users/wicha/Desktop/paeyimtax/try.html)",
+      "Bash(sed -i '' 's/function\\(\\){ fillEven\\(\\); recalc\\(\\); }/function\\(\\){ fillEven\\(\\); setTimeout\\(recalc, 0\\); }/' /Users/wicha/Desktop/paeyimtax/try.html)"
     ]
   },
   "hooks": {
