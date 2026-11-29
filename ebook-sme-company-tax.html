@@ -901,6 +901,72 @@
   // Auto-advance
   setInterval(() => goToSlide((currentSlide + 1) % sliderImgs.length), 4000);
 
+  // Demo Calculator
+  (function(){
+    function pitTax(net){
+      if(net<=0)return 0;
+      var b=[150000,300000,500000,750000,1000000,2000000,5000000,1e9];
+      var r=[0,0.05,0.10,0.15,0.20,0.25,0.30,0.35];
+      var t=0,p=0;
+      for(var i=0;i<b.length;i++){if(net<=p)break;t+=(Math.min(net,b[i])-p)*r[i];p=b[i];}
+      return t;
+    }
+    function corpTaxFn(profit){
+      if(profit<=300000)return 0;
+      if(profit<=3000000)return(profit-300000)*0.15;
+      return(3000000-300000)*0.15+(profit-3000000)*0.20;
+    }
+    function fmt(n){return Math.round(n).toLocaleString('th-TH');}
+
+    function calcPIT(profit){
+      var net=Math.max(0,profit-60000);
+      var tax=pitTax(net);
+      return{tax:tax,left:profit-tax};
+    }
+    function calcCorp(profit){
+      var best=Infinity,bestSal=0;
+      for(var s=0;s<=profit+1;s+=60000){
+        var cp=profit-s;
+        var ct=corpTaxFn(cp);
+        var divT=Math.max(0,cp-ct)*0.10;
+        var salNet=Math.max(0,s-Math.min(s*0.5,100000)-60000);
+        var salT=pitTax(salNet);
+        var total=ct+divT+salT;
+        if(total<best){best=total;bestSal=s;}
+      }
+      return{tax:best,left:profit-best};
+    }
+
+    var slider=document.getElementById('demoSlider');
+    if(!slider)return;
+
+    function update(){
+      var rev=parseInt(slider.value);
+      var profit=rev*0.6;
+      document.getElementById('demoRevVal').textContent=fmt(rev);
+      document.getElementById('demoProfitVal').textContent=fmt(profit);
+      var pit=calcPIT(profit);
+      var corp=calcCorp(profit);
+      document.getElementById('demoPitTax').textContent=fmt(pit.tax)+' บาท';
+      document.getElementById('demoPitLeft').textContent=fmt(pit.left)+' บาท';
+      document.getElementById('demoCorpTax').textContent=fmt(corp.tax)+' บาท';
+      document.getElementById('demoCorpLeft').textContent=fmt(corp.left)+' บาท';
+
+      var pitBetter=pit.left>corp.left;
+      document.getElementById('demoPitCol').classList.toggle('is-best',pitBetter);
+      document.getElementById('demoCorpCol').classList.toggle('is-best',!pitBetter);
+      document.getElementById('demoPitBadge').hidden=!pitBetter;
+      document.getElementById('demoCorpBadge').hidden=pitBetter;
+
+      var diff=Math.abs(pit.left-corp.left);
+      var who=pitBetter?'(ถ้าอยู่ในนามบุคคล)':'(ถ้าจดบริษัท)';
+      document.getElementById('demoDiffRow').innerHTML='ประหยัดได้ประมาณ <strong>'+fmt(diff)+'</strong> บาท/ปี <em style="color:rgba(255,255,255,0.4);font-weight:400;font-size:14px;">'+who+'</em>';
+    }
+
+    slider.addEventListener('input',update);
+    update();
+  })();
+
   // FAQ accordion
   document.querySelectorAll('.faq-q').forEach(q => {
     q.addEventListener('click', () => {
