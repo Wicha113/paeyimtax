@@ -230,6 +230,59 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="section" style="padding-top:72px;padding-bottom:72px;">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label">คำถามที่พบบ่อย</div>
+      <h2 style="font-size:clamp(28px,4vw,42px);font-weight:800;color:var(--dark);line-height:1.3;">คำถามก่อนนัดปรึกษา</h2>
+    </div>
+
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:12px;">
+
+      <details class="faq-item reveal" open>
+        <summary class="faq-q">ต้องมีพื้นฐานด้านภาษีก่อนไหม?</summary>
+        <div class="faq-a">ไม่ต้องเลยครับ แป๊ะจะอธิบายตั้งแต่ต้น ไม่ว่าจะเป็นเรื่องที่ดูซับซ้อนแค่ไหน ลูกค้าหลายคนบอกว่าปรึกษาครั้งแรกแล้วเข้าใจในสิ่งที่งงมาหลายปีทันที</div>
+      </details>
+
+      <details class="faq-item reveal reveal-delay-1">
+        <summary class="faq-q">ปรึกษาผ่านช่องทางไหน? ต้องเดินทางไหม?</summary>
+        <div class="faq-a">ปรึกษาทางโทรศัพท์หรือ LINE Call ไม่ต้องเดินทาง ทำได้จากทุกที่ทั่วประเทศ นัดหมายล่วงหน้า 2–3 วัน หรือถ้าด่วนนัดได้ภายในวันนี้ (ค่าปรึกษาด่วน ฿2,000)</div>
+      </details>
+
+      <details class="faq-item reveal reveal-delay-2">
+        <summary class="faq-q">ต้องเตรียมข้อมูลอะไรมาก่อน?</summary>
+        <div class="faq-a">ขึ้นอยู่กับประเด็นที่ต้องการปรึกษา โดยทั่วไปควรมี: ประเภทรายได้ของคุณ (เงินเดือน ฟรีแลนซ์ ขายของ ฯลฯ) ยอดรายได้คร่าวๆ ต่อปี และเรื่องที่อยากรู้เป็นหลัก แป๊ะจะช่วยดึงข้อมูลที่จำเป็นออกมาระหว่างคุยเอง</div>
+      </details>
+
+      <details class="faq-item reveal reveal-delay-3">
+        <summary class="faq-q">"ยื่นภาษีให้ฟรี 1 ครั้ง" หมายความว่าอะไร?</summary>
+        <div class="faq-a">แป๊ะจะช่วยยื่นแบบ ภ.ง.ด. 90/91 ผ่านระบบ e-Filing ของสรรพากรให้ 1 ครั้ง โดยไม่มีค่าใช้จ่ายเพิ่ม รวมอยู่ในทุกแพ็กเกจ ทั้งรายชั่วโมงและรายปี</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-q">แบบรายปี ฿9,900 คุ้มกว่ารายชั่วโมงในกรณีไหน?</summary>
+        <div class="faq-a">ถ้าคาดว่าจะมีคำถามมากกว่า 5–6 ครั้งต่อปี (เช่น มีธุรกิจที่เปลี่ยนแปลงบ่อย หรืออยากวางแผนภาษีระยะยาว) แบบรายปีคุ้มกว่าชัดเจน เพราะโทรปรึกษาได้ไม่จำกัดครั้ง เปรียบเทียบ: ปรึกษา 7 ครั้ง × ฿1,500 = ฿10,500 แต่รายปีจ่ายแค่ ฿9,900</div>
+      </details>
+
+      <details class="faq-item reveal reveal-delay-1">
+        <summary class="faq-q">ถ้าปัญหาซับซ้อน ชั่วโมงเดียวพอไหม?</summary>
+        <div class="faq-a">ส่วนใหญ่พอครับ แป๊ะเตรียมมาอธิบายแบบกระชับ ตรงประเด็น ให้ได้คำตอบภายในเวลา ถ้าต้องการต่อเนื่องสามารถนัดชั่วโมงถัดไปได้ในอัตราเดิม</div>
+      </details>
+
+    </div>
+  </div>
+</section>
+<style>
+  .faq-item { background:#fff; border:1px solid var(--border); border-radius:var(--radius-sm); overflow:hidden; transition:box-shadow 0.2s; }
+  .faq-item[open] { box-shadow:var(--shadow-sm); }
+  .faq-q { padding:20px 24px; font-size:16px; font-weight:700; color:var(--dark); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+  .faq-q::-webkit-details-marker { display:none; }
+  .faq-q::after { content:'＋'; font-size:18px; font-weight:400; color:var(--gold); flex-shrink:0; }
+  .faq-item[open] .faq-q::after { content:'－'; }
+  .faq-a { padding:16px 24px 20px; font-size:15px; color:var(--gray); line-height:1.75; border-top:1px solid var(--border); }
+</style>
+
 <!-- CTA -->
 <section class="cta-section" style="margin-top:80px;">
   <div class="container">
