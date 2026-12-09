@@ -146,7 +146,29 @@
 <section class="section" style="padding-top:64px;">
   <div class="container">
     <div class="section-label" style="color:var(--gold);font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">เลือกแพ็กเกจ</div>
-    <h2 style="font-size:22px;font-weight:800;color:var(--dark);margin-bottom:0;">แพ็กเกจปรึกษาส่วนตัว</h2>
+    <h2 style="font-size:22px;font-weight:800;color:var(--dark);margin-bottom:16px;">แพ็กเกจปรึกษาส่วนตัว</h2>
+
+    <!-- Slot availability -->
+    <div style="display:inline-flex;align-items:center;gap:14px;background:#FFF9E6;border:1.5px solid #F6C90E55;border-radius:var(--radius-sm);padding:14px 20px;margin-bottom:32px;flex-wrap:wrap;">
+      <div style="display:flex;align-items:center;gap:7px;">
+        <span style="width:8px;height:8px;background:#E53E3E;border-radius:50%;display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite;"></span>
+        <span style="font-size:14px;font-weight:700;color:var(--dark);">เดือนนี้เหลือ <span style="color:#E53E3E;">3 ที่</span> จาก 8</span>
+      </div>
+      <div style="display:flex;gap:5px;align-items:center;">
+        <div style="width:28px;height:8px;background:#E53E3E;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E53E3E;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E53E3E;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E8E8ED;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E8E8ED;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E8E8ED;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E8E8ED;border-radius:100px;"></div>
+        <div style="width:28px;height:8px;background:#E8E8ED;border-radius:100px;"></div>
+      </div>
+      <span style="font-size:13px;color:var(--gray);">เต็มแล้วต้องรอเดือนหน้า</span>
+    </div>
+    <style>
+      @keyframes pulse-dot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+    </style>
 
     <div class="consult-page-grid">
 
