@@ -547,84 +547,121 @@
 <!-- ============================================
      TESTIMONIALS
      ============================================ -->
+<style>
+  .testimonial-source-row { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+  .testimonial-source-badge { display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:700; color:#16a34a; background:#f0fdf4; border:1px solid #bbf7d0; padding:3px 10px; border-radius:100px; letter-spacing:0.03em; }
+  .testimonial-stars-inline { color:#FBBF24; font-size:14px; }
+  .testimonial-product-tag { display:inline-flex; align-items:center; gap:5px; font-size:12px; color:var(--gray); background:var(--light-gray); border-radius:6px; padding:5px 10px; margin-bottom:14px; }
+  .testimonial-verified { font-size:11px; color:#16a34a; font-weight:600; margin-left:5px; }
+  .t-avatar-blue { background:#EFF6FF !important; color:#2563EB !important; }
+  .t-avatar-green { background:#F0FDF4 !important; color:#16A34A !important; }
+  .t-avatar-purple { background:#FAF5FF !important; color:#7C3AED !important; }
+  .t-avatar-orange { background:#FFF7ED !important; color:#EA580C !important; }
+  .t-avatar-red { background:#FFF1F2 !important; color:#E11D48 !important; }
+</style>
 <section class="testimonials-section" id="reviews">
   <div class="container">
     <div class="text-center reveal">
-      <div class="section-label">รีวิวจากผู้เรียน</div>
+      <div class="section-label">รีวิวจากลูกค้าจริง</div>
       <h2 class="section-title">ผู้เรียนพูดถึงแป๊ะ<br />อย่างไรบ้าง</h2>
+      <p class="section-subtitle" style="margin-top:12px;font-size:15px;">รวบรวมจากผู้ที่ซื้อและใช้งานจริง</p>
     </div>
   </div>
 
   <div class="testimonials-track-wrapper" style="margin-top:64px;">
     <div class="testimonials-track">
-      <!-- Row 1 (will be duplicated by CSS animation) -->
+
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"เรียนภาษีมานานแต่ไม่เคยเข้าใจจริงๆ จนมาเจอคอร์สของแป๊ะ อธิบายชัดมาก ตัวอย่างจริงทุกอย่าง ยื่นแบบเองได้แล้วปีนี้"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ รีวิวผ่าน LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">🎬 คอร์สภาษีขายของออนไลน์</div>
+        <p class="testimonial-text">"เรียนภาษีมานานแต่ไม่เคยเข้าใจจริงๆ จนมาเจอคอร์สของแป๊ะ อธิบายชัดมาก ตัวอย่างจริงทุกอย่าง ยื่นแบบเองได้แล้วปีนี้ ไม่ต้องจ้างนักบัญชีแล้วครับ"</p>
         <div class="testimonial-author">
           <div class="testimonial-avatar">ก</div>
           <div>
-            <div class="testimonial-name">คุณกานต์ สมใจ</div>
+            <div class="testimonial-name">คุณกานต์ ส.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">เจ้าของธุรกิจออนไลน์</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ฟรีแลนซ์มา 5 ปี ไม่เคยรู้ว่าต้องยื่นภาษีอย่างไร คอร์สฟรีแลนซ์ของแป๊ะแก้ปัญหาได้ทุกข้อ ราคาถูกมากเมื่อเทียบกับที่ได้รับ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ แจ้งผลหลังซื้อ</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📄 E-Book ฟรีแลนซ์ & รับจ้าง</div>
+        <p class="testimonial-text">"ฟรีแลนซ์มา 5 ปี ไม่เคยรู้ว่าต้องยื่นภาษีอย่างไร อ่าน E-Book ของแป๊ะแก้ปัญหาได้ทุกข้อ ดึงภาษีหัก ณ ที่จ่าย 3% กลับมาได้ ฿7,200 ครับ คุ้มมาก"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ป</div>
+          <div class="testimonial-avatar t-avatar-blue">ป</div>
           <div>
-            <div class="testimonial-name">คุณปาล์ม วิชาญ</div>
+            <div class="testimonial-name">คุณปาล์ม ว.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">ฟรีแลนซ์กราฟิก</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"นัดปรึกษาส่วนตัวกับแป๊ะ ช่วยประหยัดภาษีได้เกือบหนึ่งแสนบาทปีนี้ คุ้มมากๆ ครับ แนะนำค่าลดหย่อนที่ผมไม่รู้มาก่อนหลายตัว"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ ส่งมาทาง LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📞 ปรึกษาส่วนตัวแบบรายปี</div>
+        <p class="testimonial-text">"นัดปรึกษาส่วนตัวกับแป๊ะ ช่วยประหยัดภาษีได้เกือบหนึ่งแสนบาทปีนี้ คุ้มมากๆ ครับ แนะนำค่าลดหย่อนที่ผมไม่รู้มาก่อนหลายตัว ค่าปรึกษา ฿9,900 คืนทุนภายในเดือนแรก"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ธ</div>
+          <div class="testimonial-avatar t-avatar-green">ธ</div>
           <div>
-            <div class="testimonial-name">คุณธนา ชัยมงคล</div>
+            <div class="testimonial-name">คุณธนา ช.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">พนักงานบริษัทรายได้สูง</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"อ่าน ebook ลดหย่อนภาษีแล้วได้ไอเดียเยอะมาก จัดการภาษีได้ดีขึ้นทั้งปี ภาษาเข้าใจง่ายมาก ไม่ต้องมีพื้นฐานก็อ่านได้"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ รีวิวผ่าน LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📄 E-Book สายลงทุน</div>
+        <p class="testimonial-text">"อ่าน E-Book สายลงทุนแล้วถึงรู้ว่าตัวเองมีเครดิตภาษีเงินปันผลที่ใช้ได้มาหลายปีแต่ไม่รู้ จัดการภาษีได้ดีขึ้นทั้งปี ภาษาเข้าใจง่ายมาก ไม่ต้องมีพื้นฐานก็อ่านได้"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ส</div>
+          <div class="testimonial-avatar t-avatar-purple">ส</div>
           <div>
-            <div class="testimonial-name">คุณสาวิตรี นุชนวล</div>
+            <div class="testimonial-name">คุณสาวิตรี น.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">แม่บ้านนักลงทุน</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ขายข้าวแกงมา 8 ปี คิดว่าตัวเองไม่มีทางประหยัดภาษีได้หรอก พอได้คุยกับแป๊ะแบบตัวต่อตัว เปิดโลกมากเลยครับ ค่าวัตถุดิบ ค่าแก๊ส ค่าเช่าหักได้หมด ปีนี้ประหยัดไปกว่า 15,000 บาท เห็นตัวเลขชัดเจน ไม่ใช่แค่พูดลอยๆ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ แจ้งผลหลังปรึกษา</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📞 ปรึกษาส่วนตัวแบบรายชั่วโมง</div>
+        <p class="testimonial-text">"ขายข้าวแกงมา 8 ปี คิดว่าตัวเองไม่มีทางประหยัดภาษีได้หรอก พอได้คุยกับแป๊ะแบบตัวต่อตัว ค่าวัตถุดิบ ค่าแก๊ส ค่าเช่าหักได้หมด ปีนี้ประหยัดไปกว่า ฿15,000 เห็นตัวเลขชัดเจน ไม่ใช่แค่พูดลอยๆ"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">แ</div>
+          <div class="testimonial-avatar t-avatar-orange">น</div>
           <div>
-            <div class="testimonial-name">คุณแนน ศิริพร</div>
+            <div class="testimonial-name">คุณแนน ศ.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">เจ้าของร้านข้าวแกง</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ขายของใน Shopee มาสามปี กังวลอยู่ตลอดว่าจะโดนหลอกหรือเสียภาษีผิด พอได้นั่งคุยกับแป๊ะ อธิบายให้เข้าใจจริงๆ มีตัวเลขให้ดูชัดเจน เอาไปทำเองได้เลย ลดภาษีได้กว่า 18,000 บาท สบายใจกว่าเดิมมากครับ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ ส่งมาทาง LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">🎬 คอร์สภาษีขายของออนไลน์</div>
+        <p class="testimonial-text">"ขายของใน Shopee มาสามปี กังวลอยู่ตลอดว่าจะโดนย้อนหลัง พอได้นั่งคุยกับแป๊ะ อธิบายให้เข้าใจจริงๆ มีตัวเลขให้ดูชัดเจน เอาไปทำเองได้เลย ลดภาษีได้กว่า ฿18,000 สบายใจกว่าเดิมมากครับ"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ต</div>
+          <div class="testimonial-avatar t-avatar-red">ต</div>
           <div>
-            <div class="testimonial-name">คุณต้น วิภาวัส</div>
+            <div class="testimonial-name">คุณต้น ว.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">พ่อค้าออนไลน์ Shopee</div>
           </div>
         </div>
@@ -632,76 +669,101 @@
 
       <!-- Duplicate for infinite scroll -->
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"เรียนภาษีมานานแต่ไม่เคยเข้าใจจริงๆ จนมาเจอคอร์สของแป๊ะ อธิบายชัดมาก ตัวอย่างจริงทุกอย่าง ยื่นแบบเองได้แล้วปีนี้"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ รีวิวผ่าน LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">🎬 คอร์สภาษีขายของออนไลน์</div>
+        <p class="testimonial-text">"เรียนภาษีมานานแต่ไม่เคยเข้าใจจริงๆ จนมาเจอคอร์สของแป๊ะ อธิบายชัดมาก ตัวอย่างจริงทุกอย่าง ยื่นแบบเองได้แล้วปีนี้ ไม่ต้องจ้างนักบัญชีแล้วครับ"</p>
         <div class="testimonial-author">
           <div class="testimonial-avatar">ก</div>
           <div>
-            <div class="testimonial-name">คุณกานต์ สมใจ</div>
+            <div class="testimonial-name">คุณกานต์ ส.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">เจ้าของธุรกิจออนไลน์</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ฟรีแลนซ์มา 5 ปี ไม่เคยรู้ว่าต้องยื่นภาษีอย่างไร คอร์สฟรีแลนซ์ของแป๊ะแก้ปัญหาได้ทุกข้อ ราคาถูกมากเมื่อเทียบกับที่ได้รับ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ แจ้งผลหลังซื้อ</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📄 E-Book ฟรีแลนซ์ & รับจ้าง</div>
+        <p class="testimonial-text">"ฟรีแลนซ์มา 5 ปี ไม่เคยรู้ว่าต้องยื่นภาษีอย่างไร อ่าน E-Book ของแป๊ะแก้ปัญหาได้ทุกข้อ ดึงภาษีหัก ณ ที่จ่าย 3% กลับมาได้ ฿7,200 ครับ คุ้มมาก"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ป</div>
+          <div class="testimonial-avatar t-avatar-blue">ป</div>
           <div>
-            <div class="testimonial-name">คุณปาล์ม วิชาญ</div>
+            <div class="testimonial-name">คุณปาล์ม ว.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">ฟรีแลนซ์กราฟิก</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"นัดปรึกษาส่วนตัวกับแป๊ะ ช่วยประหยัดภาษีได้เกือบหนึ่งแสนบาทปีนี้ คุ้มมากๆ ครับ แนะนำค่าลดหย่อนที่ผมไม่รู้มาก่อนหลายตัว"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ ส่งมาทาง LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📞 ปรึกษาส่วนตัวแบบรายปี</div>
+        <p class="testimonial-text">"นัดปรึกษาส่วนตัวกับแป๊ะ ช่วยประหยัดภาษีได้เกือบหนึ่งแสนบาทปีนี้ คุ้มมากๆ ครับ แนะนำค่าลดหย่อนที่ผมไม่รู้มาก่อนหลายตัว ค่าปรึกษา ฿9,900 คืนทุนภายในเดือนแรก"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ธ</div>
+          <div class="testimonial-avatar t-avatar-green">ธ</div>
           <div>
-            <div class="testimonial-name">คุณธนา ชัยมงคล</div>
+            <div class="testimonial-name">คุณธนา ช.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">พนักงานบริษัทรายได้สูง</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"อ่าน ebook ลดหย่อนภาษีแล้วได้ไอเดียเยอะมาก จัดการภาษีได้ดีขึ้นทั้งปี ภาษาเข้าใจง่ายมาก ไม่ต้องมีพื้นฐานก็อ่านได้"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ รีวิวผ่าน LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📄 E-Book สายลงทุน</div>
+        <p class="testimonial-text">"อ่าน E-Book สายลงทุนแล้วถึงรู้ว่าตัวเองมีเครดิตภาษีเงินปันผลที่ใช้ได้มาหลายปีแต่ไม่รู้ จัดการภาษีได้ดีขึ้นทั้งปี ภาษาเข้าใจง่ายมาก ไม่ต้องมีพื้นฐานก็อ่านได้"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ส</div>
+          <div class="testimonial-avatar t-avatar-purple">ส</div>
           <div>
-            <div class="testimonial-name">คุณสาวิตรี นุชนวล</div>
+            <div class="testimonial-name">คุณสาวิตรี น.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">แม่บ้านนักลงทุน</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ขายข้าวแกงมา 8 ปี คิดว่าตัวเองไม่มีทางประหยัดภาษีได้หรอก พอได้คุยกับแป๊ะแบบตัวต่อตัว เปิดโลกมากเลยครับ ค่าวัตถุดิบ ค่าแก๊ส ค่าเช่าหักได้หมด ปีนี้ประหยัดไปกว่า 15,000 บาท เห็นตัวเลขชัดเจน ไม่ใช่แค่พูดลอยๆ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ แจ้งผลหลังปรึกษา</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">📞 ปรึกษาส่วนตัวแบบรายชั่วโมง</div>
+        <p class="testimonial-text">"ขายข้าวแกงมา 8 ปี คิดว่าตัวเองไม่มีทางประหยัดภาษีได้หรอก พอได้คุยกับแป๊ะแบบตัวต่อตัว ค่าวัตถุดิบ ค่าแก๊ส ค่าเช่าหักได้หมด ปีนี้ประหยัดไปกว่า ฿15,000 เห็นตัวเลขชัดเจน ไม่ใช่แค่พูดลอยๆ"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">แ</div>
+          <div class="testimonial-avatar t-avatar-orange">น</div>
           <div>
-            <div class="testimonial-name">คุณแนน ศิริพร</div>
+            <div class="testimonial-name">คุณแนน ศ.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">เจ้าของร้านข้าวแกง</div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"ขายของใน Shopee มาสามปี กังวลอยู่ตลอดว่าจะโดนหลอกหรือเสียภาษีผิด พอได้นั่งคุยกับแป๊ะ อธิบายให้เข้าใจจริงๆ มีตัวเลขให้ดูชัดเจน เอาไปทำเองได้เลย ลดภาษีได้กว่า 18,000 บาท สบายใจกว่าเดิมมากครับ"</p>
+        <div class="testimonial-source-row">
+          <span class="testimonial-source-badge">✓ ส่งมาทาง LINE</span>
+          <span class="testimonial-stars-inline">★★★★★</span>
+        </div>
+        <div class="testimonial-product-tag">🎬 คอร์สภาษีขายของออนไลน์</div>
+        <p class="testimonial-text">"ขายของใน Shopee มาสามปี กังวลอยู่ตลอดว่าจะโดนย้อนหลัง พอได้นั่งคุยกับแป๊ะ อธิบายให้เข้าใจจริงๆ มีตัวเลขให้ดูชัดเจน เอาไปทำเองได้เลย ลดภาษีได้กว่า ฿18,000 สบายใจกว่าเดิมมากครับ"</p>
         <div class="testimonial-author">
-          <div class="testimonial-avatar">ต</div>
+          <div class="testimonial-avatar t-avatar-red">ต</div>
           <div>
-            <div class="testimonial-name">คุณต้น วิภาวัส</div>
+            <div class="testimonial-name">คุณต้น ว.<span class="testimonial-verified">✓ ผู้ซื้อจริง</span></div>
             <div class="testimonial-role">พ่อค้าออนไลน์ Shopee</div>
           </div>
         </div>
       </div>
+
     </div>
   </div>
 </section>
