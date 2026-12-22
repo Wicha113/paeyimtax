@@ -131,6 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     modalOverlay.classList.add('open');
     document.body.style.overflow = 'hidden';
   }
+  window.openPaymentModal = openPaymentModal;
 
   function closePaymentModal() {
     if (!modalOverlay) return;
