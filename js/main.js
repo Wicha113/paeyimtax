@@ -301,6 +301,14 @@ document.addEventListener('DOMContentLoaded', () => {
     searchInput?.addEventListener('input', () => { if (searchInput.value === '') { activeQuery = ''; applyBlogFilter(); } });
   }
 
+  // === FAQ Accordion (div-based, not details/summary) ===
+  document.querySelectorAll('.faq-item .faq-q').forEach(q => {
+    if (q.closest('details')) return; // skip native <details>
+    q.addEventListener('click', () => {
+      q.closest('.faq-item').classList.toggle('open');
+    });
+  });
+
   // === Active nav link highlight ===
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.nav-links a[href^="#"], .mobile-nav a[href^="#"]');
