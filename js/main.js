@@ -142,6 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
   paymentTriggers.forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
+      e.stopPropagation();
       const name = btn.dataset.product || 'คอร์สภาษี';
       const price = btn.dataset.price || '';
       openPaymentModal(name, price);
